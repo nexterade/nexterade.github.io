@@ -7,7 +7,7 @@ window.HIKARI_PROFILE = {
   },
   links: {
     github: "https://github.com/nexterade",
-    email: "mailto:hello@example.com"
+    email: "mailto:nexterade@gmail.com"
   },
   timeZone: "Asia/Jakarta"
 };

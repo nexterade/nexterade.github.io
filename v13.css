@@ -21,3 +21,9 @@ dialog input{width:100%;background:var(--panel2);color:var(--text);border:1px so
 @keyframes bye{to{opacity:0;visibility:hidden}}
 @media(prefers-reduced-motion:reduce){.intro,.wipe{display:none}dialog[open]{animation:none}}
 @media(min-width:761px){.project-grid .project-card:last-child:nth-child(even){grid-column:span 2}}
+
+.shot{display:block;width:100%;height:auto;border-radius:8px}.featured .shot{max-height:420px;object-fit:contain}
+.term{margin:0;padding:18px;background:#0a0c10;color:var(--lime);font:12px/1.8 var(--mono);overflow:auto}
+.tags,.gh{font:11px var(--mono);color:var(--muted);padding:0 18px;margin:6px 0}
+.project-card details{padding:0 18px 16px;position:relative;z-index:2}.project-card summary{cursor:pointer}.project-card details pre{overflow:auto;font:12px var(--mono)}
+.project-card>.peek{margin:0 18px 18px;position:relative;z-index:2}

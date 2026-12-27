@@ -100,3 +100,20 @@
   document.addEventListener('keydown', e => { if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') { e.preventDefault(); openPal(); } });
   $('#bCmd').onclick = openPal; $('#bTerm').onclick = openTerm;
 })();
+
+(() => {
+  document.addEventListener('click', e => {
+    const b = e.target.closest('.copy'); if (!b) return;
+    navigator.clipboard?.writeText(b.previousElementSibling.textContent).then(() => b.textContent = 'Tersalin ✓', () => b.textContent = 'Gagal, salin manual');
+  });
+  document.querySelectorAll('.gh').forEach(async el => {
+    try {
+      const r = await fetch('https://api.github.com/repos/nexterade/' + el.dataset.repo);
+      if (!r.ok) return;
+      const d = await r.json();
+      el.textContent = `★ ${d.stargazers_count} · diperbarui ${new Date(d.pushed_at).toLocaleDateString('id-ID')}`;
+    } catch {}
+  });
+  const fromHash = () => document.querySelector('#p-' + CSS.escape(location.hash.slice(1)) + ' > .peek')?.click();
+  addEventListener('hashchange', fromHash); fromHash();
+})();

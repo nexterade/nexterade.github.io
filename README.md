@@ -67,3 +67,4 @@ MIT. See `LICENSE`.
 - Preview proyek, suara opsional (default mati), warna aksen
 - File baru: `v13.js`, `v13.css`
 - Card HIKARI /.LAB
+\n## v1.4 — Real Content\n- Card DESK, /.CLASH, /.LAB dengan banner, cara pasang, dan data GitHub\n- Link langsung: `#desk`, `#clash`, `#lab`\n- Email dan meta Open Graph\n

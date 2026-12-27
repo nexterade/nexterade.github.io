@@ -5,6 +5,12 @@
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
   <meta name="theme-color" content="#111316">
   <meta name="description" content="Personal portfolio of NEXTERADE — developer, builder, and independent maker.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="NEXTERADE — HIKARI ./DESK">
+  <meta property="og:description" content="HIKARI ./DESK, /.CLASH, dan /.LAB: tool yang jalan di perangkat sendiri.">
+  <meta property="og:url" content="https://nexterade.github.io/">
+  <meta property="og:image" content="https://nexterade.github.io/assets/desk.jpg">
+  <meta name="twitter:card" content="summary_large_image">
   <title>NEXTERADE — HIKARI ./DESK</title>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -34,7 +40,7 @@
     <div class="side-bottom">
       <div class="side-label">SESSION</div>
       <div class="session-card"><span class="session-icon">◈</span><div><b>LOCAL PROFILE</b><small>Static · GitHub Pages</small></div><span class="live-dot"></span></div>
-      <div class="side-foot"><span>HIKARI ./DESK</span><span>v1.3 WORKSPACE</span></div>
+      <div class="side-foot"><span>HIKARI ./DESK</span><span>v1.4 CONTENT</span></div>
     </div>
   </aside>
   <main class="main-content">
@@ -66,10 +72,18 @@
     <section class="section projects-section" id="projects">
       <div class="section-head"><div><span class="section-index">02 / SELECTED WORK</span><h2>Things I've <em>built.</em></h2></div><a class="text-link" data-link="github" href="https://github.com/nexterade" target="_blank" rel="noreferrer">VIEW GITHUB PROFILE ↗</a></div>
       <div class="project-grid" id="projectGrid">
-        <article class="project-card featured"><div class="project-top"><span>01 / FLAGSHIP</span><span class="project-state"><i></i> ACTIVE</span></div><div class="project-art art-hikari"><div class="art-window"><div class="art-bar"><i></i><i></i><i></i><span>hikari://workspace</span></div><div class="art-content"><div class="art-sidebar"><b></b><b></b><b></b><b></b></div><div class="art-main"><div class="art-line wide"></div><div class="art-line"></div><div class="art-panels"><i></i><i></i><i></i></div><div class="art-line short"></div></div></div></div><span class="art-caption">A TOOL FOR EVERY FILE.</span></div><div class="project-info"><div><h3>HIKARI ./DESK</h3><p>A lightweight local workspace for reading, writing, and managing files — designed to stay useful across devices.</p></div><a class="circle-link" href="https://github.com/nexterade/hikari-desk" target="_blank" rel="noreferrer" aria-label="Open Hikari Desk repository">↗</a></div><div class="tags"><span>PYTHON</span><span>JAVASCRIPT</span><span>HTML / CSS</span><span>ANDROID</span></div></article>
-        <article class="project-card"><div class="project-top"><span>02 / NETWORKING</span><span class="project-state"><i></i> EXPERIMENTAL</span></div><div class="project-art art-clash"><div class="network-node n1">CORE</div><div class="network-node n2">RULES</div><div class="network-node n3">ROUTE</div><div class="network-center">H<span>↗</span></div><svg viewBox="0 0 400 190" preserveAspectRatio="none"><path d="M200 92 L85 42 M200 92 L315 42 M200 92 L200 160"/></svg><span class="art-caption">SMART ROUTING / PROXY TOOLS</span></div><div class="project-info"><div><h3>HIKARI ./CLASH</h3><p>Proxy workflow and dashboard experiments focused on clear controls and practical routing.</p></div><a class="circle-link" href="https://github.com/nexterade/hikari-clash" target="_blank" rel="noreferrer" aria-label="Open Hikari Clash repository">↗</a></div><div class="tags"><span>MIHOMO</span><span>TERMUX</span><span>SHELL</span><span>UI</span></div></article>
-        <article class="project-card"><div class="project-top"><span>03 / TERMINAL</span><span class="project-state muted-state"><i></i> IN PROGRESS</span></div><div class="project-art art-terminal"><div class="terminal-card"><div class="terminal-head"><span>hika — zsh</span><span>•••</span></div><p><b>❯</b> neofetch</p><p class="terminal-dim">HIKAリ / ANDROID</p><p><b>❯</b> <span class="terminal-green">crafting a better shell_</span></p><div class="terminal-cursor"></div></div><span class="art-caption">A BETTER TERMINAL EXPERIENCE</span></div><div class="project-info"><div><h3>HIKAリ</h3><p>A personal terminal environment concept for Android, tuned for clarity, speed, and daily use.</p></div><a class="circle-link" href="https://github.com/nexterade" target="_blank" rel="noreferrer" aria-label="Explore related repositories">↗</a></div><div class="tags"><span>TERMUX</span><span>ZSH</span><span>CLI</span><span>ANDROID</span></div></article>
-      <article class="project-card"><div class="project-top"><span>04 / GIT TOOLS</span><span class="project-state"><i></i> ACTIVE</span></div><h3>HIKARI /.LAB</h3><p>Offline-first terminal console for safer Git and GitHub workflows.</p><a class="circle-link" href="https://github.com/nexterade/hikari" aria-label="Open HIKARI LAB repository">↗</a></article>
+      <article class="project-card featured" id="p-desk"><div class="project-top"><span>01 / FLAGSHIP</span><span class="project-state"><i></i> v1.25.0</span></div><img class="shot" src="assets/desk.jpg" alt="Banner HIKARI DESK" loading="lazy"><div class="project-info"><div><h3>HIKARI ./DESK</h3><p>Open anything, view everything. Read, write and manage files on your own device. No account, no upload.</p></div><a class="circle-link" href="https://github.com/nexterade/hikari-desk" aria-label="Buka repo HIKARI ./DESK">↗</a></div><p class="tags">Python · JavaScript · Android / Windows / Linux / macOS</p><p class="gh" data-repo="hikari-desk"></p><details><summary>Cara pasang</summary><pre>git clone https://github.com/nexterade/hikari-desk
+cd hikari-desk
+python serve.py</pre><button class="peek copy">Salin</button></details></article>
+      <article class="project-card" id="p-clash"><div class="project-top"><span>02 / NETWORKING</span><span class="project-state"><i></i> v0.33.0</span></div><img class="shot" src="assets/clash.jpg" alt="Banner HIKARI CLASH" loading="lazy"><div class="project-info"><div><h3>HIKARI /.CLASH</h3><p>Toolkit CLI offline untuk convert dan generate config Mihomo: satu template untuk Box for Root, Nikki, dan OpenClash.</p></div><a class="circle-link" href="https://github.com/nexterade/hikari-clash" aria-label="Buka repo HIKARI /.CLASH">↗</a></div><p class="tags">Python · Mihomo · Termux</p><p class="gh" data-repo="hikari-clash"></p><details><summary>Cara pasang</summary><pre>git clone https://github.com/nexterade/hikari-clash</pre><button class="peek copy">Salin</button></details></article>
+      <article class="project-card" id="p-lab"><div class="project-top"><span>03 / GIT TOOLS</span><span class="project-state"><i></i> v2.2.2</span></div><pre class="shot term">[] H I K A R I /.LAB
+v2.2.2 · 光 · OFFLINE-FIRST
+──────────────────────
+❯ Local Mode  ·  Git Mode
+❯ aksi berisiko? [y/N]</pre><div class="project-info"><div><h3>HIKARI /.LAB</h3><p>Konsol Git/GitHub yang aman dan offline-first. Aksi berisiko selalu default N.</p></div><a class="circle-link" href="https://github.com/nexterade/hikari" aria-label="Buka repo HIKARI /.LAB">↗</a></div><p class="tags">Python 3.10+ · stdlib · CLI</p><p class="gh" data-repo="hikari"></p><details><summary>Cara pasang</summary><pre>git clone https://github.com/nexterade/hikari
+cd hikari
+pip install .
+hikari</pre><button class="peek copy">Salin</button></details></article>
       </div>
       <p class="project-disclaimer">Selected projects and experiments. Some are evolving — documentation and repositories are the source of truth.</p>
     </section>
@@ -82,7 +96,7 @@
         <div class="tool-group"><span class="tool-icon">⌁</span><div><h3>WORKFLOW</h3><p>Research <span>·</span> Prototype <span>·</span> Test <span>·</span> Iterate</p></div></div>
       </div>
     </section>
-    <section class="contact-section" id="contact"><div class="contact-glow"></div><span class="section-index">04 / CONTACT</span><h2>Have an idea?<br><em>Let's make it real.</em></h2><p>Open to thoughtful collaborations, useful projects, and conversations about building better tools.</p><div class="contact-actions"><a class="btn-primary" data-link="email" href="mailto:hello@example.com">Send an email <span>↗</span></a><a class="btn-outline" data-link="github" href="https://github.com/nexterade" target="_blank" rel="noreferrer">GitHub profile ↗</a></div></section>
+    <section class="contact-section" id="contact"><div class="contact-glow"></div><span class="section-index">04 / CONTACT</span><h2>Have an idea?<br><em>Let's make it real.</em></h2><p>Open to thoughtful collaborations, useful projects, and conversations about building better tools.</p><div class="contact-actions"><a class="btn-primary" data-link="email" href="mailto:nexterade@gmail.com">Send an email <span>↗</span></a><a class="btn-outline" data-link="github" href="https://github.com/nexterade" target="_blank" rel="noreferrer">GitHub profile ↗</a></div></section>
     <footer><a class="footer-brand" href="#home">HIKARI <i>./</i> DESK</a><span>DESIGNED TO BE LIGHT. BUILT TO BE USEFUL.</span><span>© <span id="year"></span> <b data-profile="name">NEXTERADE</b></span></footer>
   </main>
 </div>
