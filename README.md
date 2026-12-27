@@ -43,3 +43,21 @@ Then edit `index.html` to change the biography, project descriptions, project li
 ## License
 
 MIT. See `LICENSE`.
+
+
+## Motion & interaction
+- Scroll-triggered reveal transitions with staggered timing
+- Hero ambient glow, floating mark, and drifting orbit rings
+- Subtle pointer-based hero depth and project-card 3D tilt (desktop)
+- Layered hover states, button sheen, card highlight, and toolkit feedback
+- Sticky topbar glass treatment on scroll
+- Respects `prefers-reduced-motion`; touch devices avoid pointer-only effects
+
+
+## v1.2 — Cinematic motion
+- Thin scroll progress indicator with HIKARI gradient
+- Ambient pointer aura and project-card spotlight (desktop)
+- Magnetic micro-interactions for primary actions
+- Section focus transitions and animated contact gradient
+- Additional layered hover states and subtle scroll-linked depth
+- No GSAP, no runtime dependency, no scroll hijacking
