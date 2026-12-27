@@ -1,0 +1,23 @@
+dialog{background:var(--panel);color:var(--text);border:1px solid var(--line);border-radius:14px;width:min(620px,calc(100vw - 24px));max-height:80dvh;padding:16px;box-shadow:0 24px 80px #000b}
+dialog::backdrop{background:#05070acc;backdrop-filter:blur(6px)}
+dialog[open]{animation:pop .28s ease}
+@keyframes pop{from{opacity:0;transform:translateY(18px) scale(.96)}}
+dialog input{width:100%;background:var(--panel2);color:var(--text);border:1px solid var(--line);border-radius:8px;padding:10px;font:13px var(--mono)}
+.x-btn,.tool-btn,#cmdList button,.peek{background:var(--panel2);color:var(--text);border:1px solid var(--line);border-radius:8px;padding:6px 11px;font:11px var(--mono);cursor:pointer}
+.x-btn{float:right;margin:0 0 8px 8px}
+#cmdList button{display:block;width:100%;text-align:left;margin-top:6px}
+#cmdList button.sel,.tool-btn:hover,.peek:hover{border-color:var(--lime)}
+#termOut{font:12px/1.7 var(--mono);white-space:pre-wrap;max-height:45dvh;overflow:auto}
+.toolbar{position:fixed;right:14px;bottom:calc(14px + env(safe-area-inset-bottom,0px));z-index:40;display:flex;gap:6px;align-items:center}
+.toolbar input{width:30px;height:28px;border:0;background:none;padding:0}
+.peek{margin-top:12px}
+.wipe{position:fixed;inset:0;z-index:60;pointer-events:none;background:linear-gradient(110deg,transparent,var(--lime),transparent);opacity:0}
+.wipe.go{animation:wipe .55s ease}
+@keyframes wipe{0%{opacity:0;transform:translateX(-100%)}50%{opacity:.22}100%{opacity:0;transform:translateX(100%)}}
+.intro{position:fixed;inset:0;z-index:70;background:var(--bg);display:grid;place-content:center;justify-items:center;gap:16px;font:500 14px var(--mono);letter-spacing:.3em;animation:bye .4s 1.3s forwards}
+.intro b{font:800 44px var(--sans);color:var(--lime)}
+.intro i{width:160px;height:2px;background:var(--lime);transform-origin:left;animation:load 1.2s ease both}
+@keyframes load{from{transform:scaleX(0)}}
+@keyframes bye{to{opacity:0;visibility:hidden}}
+@media(prefers-reduced-motion:reduce){.intro,.wipe{display:none}dialog[open]{animation:none}}
+@media(min-width:761px){.project-grid .project-card:last-child:nth-child(even){grid-column:span 2}}

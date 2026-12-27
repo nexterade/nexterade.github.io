@@ -61,3 +61,9 @@ MIT. See `LICENSE`.
 - Section focus transitions and animated contact gradient
 - Additional layered hover states and subtle scroll-linked depth
 - No GSAP, no runtime dependency, no scroll hijacking
+
+## v1.3 — Premium Workspace
+- Intro HIKARI, transisi antar-section, command palette (Ctrl+K), terminal overlay
+- Preview proyek, suara opsional (default mati), warna aksen
+- File baru: `v13.js`, `v13.css`
+- Card HIKARI /.LAB

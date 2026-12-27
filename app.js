@@ -139,7 +139,8 @@
   document.getElementById('year').textContent = new Date().getFullYear();
   const toggle = document.getElementById('menuToggle');
   const sidebar = document.getElementById('sidebar');
-  toggle?.addEventListener('click',()=>sidebar.classList.toggle('open'));
+  toggle?.addEventListener('click',()=>toggle.setAttribute('aria-expanded',sidebar.classList.toggle('open')));
+  document.addEventListener('keydown',e=>{if(e.key==='Escape'){sidebar.classList.remove('open');toggle?.setAttribute('aria-expanded','false')}});
   document.querySelectorAll('.nav-link').forEach(link => link.addEventListener('click',()=>{
     document.querySelectorAll('.nav-link').forEach(item=>item.classList.remove('active'));
     link.classList.add('active'); sidebar.classList.remove('open');
