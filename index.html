@@ -1,104 +1,145 @@
 <!doctype html>
 <html lang="en" data-theme="dark">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-  <meta name="theme-color" content="#111316">
-  <meta name="description" content="Personal portfolio of NEXTERADE — developer, builder, and independent maker.">
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="NEXTERADE — HIKARI ./DESK">
-  <meta property="og:description" content="HIKARI ./DESK, /.CLASH, dan /.LAB: tool yang jalan di perangkat sendiri.">
-  <meta property="og:url" content="https://nexterade.github.io/">
-  <meta property="og:image" content="https://nexterade.github.io/assets/desk.jpg">
-  <meta name="twitter:card" content="summary_large_image">
-  <title>NEXTERADE — HIKARI ./DESK</title>
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
-  <link rel="stylesheet" href="v13.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0f1115">
+<meta name="description" content="HIKARI ./HUB: tools by NEXTERADE that run on your own device. Try them live.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="HIKARI ./HUB — NEXTERADE">
+<meta property="og:description" content="HIKARI ./DESK, /.CLASH, dan /.LAB: tool yang jalan di perangkat sendiri.">
+<meta property="og:url" content="https://nexterade.github.io/">
+<meta property="og:image" content="https://nexterade.github.io/assets/desk.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<title>HIKARI ./HUB — NEXTERADE</title>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="ambient ambient-a"></div><div class="ambient ambient-b"></div><div class="pointer-aura" id="pointerAura" aria-hidden="true"></div>
-<div class="scroll-progress" id="scrollProgress" aria-hidden="true"><span></span></div>
+<a class="skip" href="#main">Skip to content</a>
+<div class="progress" aria-hidden="true"><span id="progress"></span></div>
 <header class="topbar">
-  <a class="brand" href="#home" aria-label="HIKARI Desk home"><span class="brand-mark">H<span>↗</span></span><span>HIKARI <i>./</i> DESK</span><small>PORTFOLIO EDITION</small></a>
-  <div class="top-meta"><span class="status-dot"></span><span>AVAILABLE FOR SELECT PROJECTS</span><span class="clock" id="clock">--:--:--</span></div>
-  <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+  <a class="brand" href="#home" aria-label="HIKARI Hub home"><svg class="logo" viewBox="0 0 132 96" aria-hidden="true"><path class="bar" d="M76 72h48v16H76z"/><path class="tri" d="M8 8l60 40-60 40z"/></svg><span>HIKARI <i>./</i>HUB</span><em>PRO</em></a>
+  <span class="clock" id="clock"></span>
+  <button class="icon-btn" id="toolsBtn" aria-label="Tools" aria-expanded="false" aria-controls="tools"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2.5"/><circle cx="15" cy="17" r="2.5"/></svg></button>
 </header>
-<div class="app-shell">
-  <aside class="sidebar" id="sidebar">
-    <div class="side-label">WORKSPACE</div>
-    <nav>
-      <a class="nav-link active" href="#home"><span class="nav-icon">⌂</span> Overview <kbd>01</kbd></a>
-      <a class="nav-link" href="#about"><span class="nav-icon">◉</span> About <kbd>02</kbd></a>
-      <a class="nav-link" href="#projects"><span class="nav-icon">▧</span> Projects <kbd>03</kbd></a>
-      <a class="nav-link" href="#stack"><span class="nav-icon">⌘</span> Toolkit <kbd>04</kbd></a>
-      <a class="nav-link" href="#contact"><span class="nav-icon">↗</span> Contact <kbd>05</kbd></a>
-    </nav>
-    <div class="side-bottom">
-      <div class="side-label">SESSION</div>
-      <div class="session-card"><span class="session-icon">◈</span><div><b>LOCAL PROFILE</b><small>Static · GitHub Pages</small></div><span class="live-dot"></span></div>
-      <div class="side-foot"><span>HIKARI ./DESK</span><span>v1.4 CONTENT</span></div>
-    </div>
-  </aside>
-  <main class="main-content">
-    <section class="hero" id="home">
-      <div class="hero-copy">
-        <div class="eyebrow"><span class="tiny-pulse"></span> PERSONAL WORKSPACE <span class="eyebrow-line"></span> <span>001 — 2026</span></div>
-        <p class="hero-kicker">INDEPENDENT DEVELOPER / DIGITAL MAKER</p>
-        <h1>Building useful<br>things for the <em>digital world.</em></h1>
-        <p class="hero-intro">I'm <strong data-profile="name">NEXTERADE</strong> — an independent maker exploring software, interface design, automation, and practical tools. This is my corner of the internet.</p>
-        <div class="hero-actions"><a class="btn-primary" href="#projects">Explore projects <span>↗</span></a><a class="btn-quiet" href="#contact">Get in touch <span>→</span></a></div>
-      </div>
-      <div class="hero-visual" aria-label="Abstract Hikari workspace illustration">
-        <div class="visual-glow"></div><div class="visual-grid"></div>
-        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
-        <div class="hero-symbol"><span class="symbol-bracket">[</span><span class="symbol-core">H<span>↗</span></span><span class="symbol-bracket">]</span></div>
-        <div class="float-chip chip-top"><i></i> SYSTEM ONLINE</div>
-        <div class="float-chip chip-bottom"><span>✳</span> CREATE / ITERATE / IMPROVE</div>
-        <div class="visual-index">HK—001 <span>FIG. 01</span></div>
-      </div>
-      <div class="hero-bottom"><span>SCROLL TO EXPLORE</span><span class="scroll-line"></span><span>BOGOR, ID <b id="localTime">GMT+7</b></span></div>
-    </section>
-    <section class="section about-section" id="about">
-      <div class="section-head"><div><span class="section-index">01 / PROFILE</span><h2>A little <em>about me.</em></h2></div><span class="section-note">THE PERSON BEHIND THE BUILDS</span></div>
-      <div class="about-grid">
-        <div class="about-lead"><div class="quote-mark">“</div><p>Curiosity is the starting point. Building something that works — and feels right to use — is the goal.</p><span class="quote-caption">A PERSONAL WORKING PRINCIPLE</span></div>
-        <div class="about-body"><p>I enjoy turning ideas into practical digital experiences. My interests sit somewhere between development, interface craft, Android experimentation, and open-source tooling.</p><p>I value thoughtful details, lightweight solutions, and learning by taking things apart, understanding how they work, then making them better.</p><div class="facts"><div><small>BASED IN</small><b data-profile="location">Indonesia</b></div><div><small>FOCUS</small><b data-profile="focus">Software · UI/UX · Open source</b></div><div><small>APPROACH</small><b>Build · Test · Refine</b></div></div></div>
-      </div>
-    </section>
-    <section class="section projects-section" id="projects">
-      <div class="section-head"><div><span class="section-index">02 / SELECTED WORK</span><h2>Things I've <em>built.</em></h2></div><a class="text-link" data-link="github" href="https://github.com/nexterade" target="_blank" rel="noreferrer">VIEW GITHUB PROFILE ↗</a></div>
-      <div class="project-grid" id="projectGrid">
-      <article class="project-card featured" id="p-desk"><div class="project-top"><span>01 / FLAGSHIP</span><span class="project-state"><i></i> v1.25.0</span></div><img class="shot" src="assets/desk.jpg" alt="Banner HIKARI DESK" loading="lazy"><div class="project-info"><div><h3>HIKARI ./DESK</h3><p>Open anything, view everything. Read, write and manage files on your own device. No account, no upload.</p></div><a class="circle-link" href="https://github.com/nexterade/hikari-desk" aria-label="Buka repo HIKARI ./DESK">↗</a></div><p class="tags">Python · JavaScript · Android / Windows / Linux / macOS</p><p class="gh" data-repo="hikari-desk"></p><details><summary>Cara pasang</summary><pre>git clone https://github.com/nexterade/hikari-desk
+
+<div class="drop" id="tools" role="group" aria-label="Tools" hidden>
+  <p class="label">ACCENT</p>
+  <div class="swatches" id="swatches"></div>
+  <p class="label">THEME</p>
+  <div class="seg" id="themeSeg"><button data-t="light">Light</button><button data-t="dark">Dark</button><button data-t="auto">Auto</button></div>
+  <label class="label" for="vol">VOLUME <output id="volOut"></output></label>
+  <input type="range" id="vol" min="0" max="100" step="5">
+  <button class="row" id="bCmd">Command palette <kbd>Ctrl K</kbd></button>
+  <button class="row" id="bTerm">Terminal <kbd>~/</kbd></button>
+</div>
+<div class="drop wide" id="palette" role="dialog" aria-label="Command palette" hidden>
+  <input id="cmdIn" placeholder="Cari perintah…" aria-label="Cari perintah" autocomplete="off"><div id="cmdList"></div>
+</div>
+<div class="drop wide" id="terminal" role="dialog" aria-label="Terminal" hidden>
+  <p class="label">hikari://terminal</p><div id="termOut" aria-live="polite">Ketik help
+</div><input id="termIn" aria-label="Perintah terminal" autocomplete="off" autocapitalize="off" spellcheck="false">
+</div>
+
+<div class="shell">
+<aside class="sidebar">
+  <p class="label">WORKSPACE</p>
+  <nav aria-label="Main"><a class="side-link" href="#home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/></svg><span>Overview</span></a><a class="side-link" href="#products"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v14H4zM4 10h16"/></svg><span>Products</span></a><a class="side-link" href="#demo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l11 7-11 7z"/></svg><span>Live demo</span></a><a class="side-link" href="#about"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-5 15-5 16 0"/></svg><span>About</span></a><a class="side-link" href="#contact"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v12H3zM3 7l9 7 9-7"/></svg><span>Contact</span></a></nav>
+  <div class="side-foot"><span>HIKARI ./HUB</span><span>v2.0.0</span></div>
+</aside>
+
+<main id="main">
+<section class="hero" id="home">
+  <div class="reveal">
+    <p class="eyebrow"><i></i>TOOLS THAT RUN ON YOUR OWN DEVICE</p>
+    <h1>Building useful things for the <em>digital world.</em></h1>
+    <p class="lead">I'm <strong data-profile="name">NEXTERADE</strong>, an independent maker. Three tools, no account and no upload. Try them here before you install.</p>
+    <div class="actions"><button class="btn solid" data-demo="desk">Try the live demo</button><a class="btn" href="#products">See products</a></div>
+  </div>
+  <div class="hero-art reveal" aria-hidden="true"><div class="orbit a"></div><div class="orbit b"></div><div class="tile"><svg class="logo" viewBox="0 0 132 96" aria-hidden="true"><path class="bar" d="M76 72h48v16H76z"/><path class="tri" d="M8 8l60 40-60 40z"/></svg></div></div>
+</section>
+
+<section class="section" id="products">
+  <header class="head reveal"><p class="label">01 / PRODUCTS</p><h2>Things I've <em>built.</em></h2></header>
+  <div class="grid"><article class="card featured reveal" id="p-desk">
+  <div class="card-top"><span>01 / FLAGSHIP</span><span class="ver"><i></i>v1.25.0</span></div>
+  <img class="shot" src="assets/desk.jpg" width="1200" height="600" alt="HIKARI ./DESK di desktop dan HP" loading="lazy">
+  <div class="card-body"><h3>HIKARI ./DESK</h3><p>Open anything, view everything. Read, write and manage files on your own device. No account, no upload.</p><p class="tags">Python · JavaScript · Android / Windows / Linux / macOS</p><p class="gh" data-repo="hikari-desk"></p>
+  <div class="card-actions"><button class="btn solid sm" data-demo="desk">Live demo</button><a class="btn sm" href="https://github.com/nexterade/hikari-desk" target="_blank" rel="noreferrer">Repo ↗</a></div>
+  <details><summary>Cara pasang</summary><pre>git clone https://github.com/nexterade/hikari-desk
 cd hikari-desk
-python serve.py</pre><button class="peek copy">Salin</button></details></article>
-      <article class="project-card" id="p-clash"><div class="project-top"><span>02 / NETWORKING</span><span class="project-state"><i></i> v0.33.0</span></div><img class="shot" src="assets/clash.jpg" alt="Banner HIKARI CLASH" loading="lazy"><div class="project-info"><div><h3>HIKARI /.CLASH</h3><p>Toolkit CLI offline untuk convert dan generate config Mihomo: satu template untuk Box for Root, Nikki, dan OpenClash.</p></div><a class="circle-link" href="https://github.com/nexterade/hikari-clash" aria-label="Buka repo HIKARI /.CLASH">↗</a></div><p class="tags">Python · Mihomo · Termux</p><p class="gh" data-repo="hikari-clash"></p><details><summary>Cara pasang</summary><pre>git clone https://github.com/nexterade/hikari-clash</pre><button class="peek copy">Salin</button></details></article>
-      <article class="project-card" id="p-lab"><div class="project-top"><span>03 / GIT TOOLS</span><span class="project-state"><i></i> v2.2.2</span></div><pre class="shot term">[] H I K A R I /.LAB
+python serve.py</pre><button class="btn sm copy">Salin</button></details></div>
+</article><article class="card reveal" id="p-clash">
+  <div class="card-top"><span>02 / NETWORKING</span><span class="ver"><i></i>v0.33.0</span></div>
+  <img class="shot" src="assets/clash.jpg" width="1200" height="600" alt="Banner HIKARI /.CLASH" loading="lazy">
+  <div class="card-body"><h3>HIKARI /.CLASH</h3><p>Toolkit CLI offline untuk convert dan generate config Mihomo: satu template untuk Box for Root, Nikki, dan OpenClash.</p><p class="tags">Python · Mihomo · Termux</p><p class="gh" data-repo="hikari-clash"></p>
+  <div class="card-actions"><button class="btn solid sm" data-demo="clash">Live demo</button><a class="btn sm" href="https://github.com/nexterade/hikari-clash" target="_blank" rel="noreferrer">Repo ↗</a></div>
+  <details><summary>Cara pasang</summary><pre>git clone https://github.com/nexterade/hikari-clash</pre><button class="btn sm copy">Salin</button></details></div>
+</article><article class="card reveal" id="p-lab">
+  <div class="card-top"><span>03 / GIT TOOLS</span><span class="ver"><i></i>v2.2.2</span></div>
+  <pre class="shot term">[] H I K A R I /.LAB
 v2.2.2 · 光 · OFFLINE-FIRST
 ──────────────────────
 ❯ Local Mode  ·  Git Mode
-❯ aksi berisiko? [y/N]</pre><div class="project-info"><div><h3>HIKARI /.LAB</h3><p>Konsol Git/GitHub yang aman dan offline-first. Aksi berisiko selalu default N.</p></div><a class="circle-link" href="https://github.com/nexterade/hikari" aria-label="Buka repo HIKARI /.LAB">↗</a></div><p class="tags">Python 3.10+ · stdlib · CLI</p><p class="gh" data-repo="hikari"></p><details><summary>Cara pasang</summary><pre>git clone https://github.com/nexterade/hikari
+❯ aksi berisiko? [y/N]</pre>
+  <div class="card-body"><h3>HIKARI /.LAB</h3><p>Konsol Git/GitHub yang aman dan offline-first. Aksi berisiko selalu default N.</p><p class="tags">Python 3.10+ · stdlib · CLI</p><p class="gh" data-repo="hikari"></p>
+  <div class="card-actions"><button class="btn solid sm" data-demo="lab">Live demo</button><a class="btn sm" href="https://github.com/nexterade/hikari" target="_blank" rel="noreferrer">Repo ↗</a></div>
+  <details><summary>Cara pasang</summary><pre>git clone https://github.com/nexterade/hikari
 cd hikari
 pip install .
-hikari</pre><button class="peek copy">Salin</button></details></article>
-      </div>
-      <p class="project-disclaimer">Selected projects and experiments. Some are evolving — documentation and repositories are the source of truth.</p>
-    </section>
-    <section class="section toolkit-section" id="stack">
-      <div class="section-head"><div><span class="section-index">03 / TOOLKIT</span><h2>Tools of the <em>trade.</em></h2></div><span class="section-note">A WORKING TOOLKIT, ALWAYS EVOLVING</span></div>
-      <div class="toolkit-grid">
-        <div class="tool-group"><span class="tool-icon">⌘</span><div><h3>DEVELOPMENT</h3><p>Python <span>·</span> JavaScript <span>·</span> HTML <span>·</span> CSS <span>·</span> Shell</p></div></div>
-        <div class="tool-group"><span class="tool-icon">▤</span><div><h3>PLATFORMS</h3><p>Android <span>·</span> Termux <span>·</span> Linux <span>·</span> GitHub</p></div></div>
-        <div class="tool-group"><span class="tool-icon">◈</span><div><h3>INTERESTS</h3><p>UI/UX <span>·</span> Automation <span>·</span> Open source <span>·</span> Networking</p></div></div>
-        <div class="tool-group"><span class="tool-icon">⌁</span><div><h3>WORKFLOW</h3><p>Research <span>·</span> Prototype <span>·</span> Test <span>·</span> Iterate</p></div></div>
-      </div>
-    </section>
-    <section class="contact-section" id="contact"><div class="contact-glow"></div><span class="section-index">04 / CONTACT</span><h2>Have an idea?<br><em>Let's make it real.</em></h2><p>Open to thoughtful collaborations, useful projects, and conversations about building better tools.</p><div class="contact-actions"><a class="btn-primary" data-link="email" href="mailto:nexterade@gmail.com">Send an email <span>↗</span></a><a class="btn-outline" data-link="github" href="https://github.com/nexterade" target="_blank" rel="noreferrer">GitHub profile ↗</a></div></section>
-    <footer><a class="footer-brand" href="#home">HIKARI <i>./</i> DESK</a><span>DESIGNED TO BE LIGHT. BUILT TO BE USEFUL.</span><span>© <span id="year"></span> <b data-profile="name">NEXTERADE</b></span></footer>
-  </main>
+hikari</pre><button class="btn sm copy">Salin</button></details></div>
+</article></div>
+  <p class="note">Some projects are still evolving. Documentation and repositories are the source of truth.</p>
+</section>
+
+<section class="section" id="demo">
+  <header class="head reveal"><p class="label">02 / LIVE DEMO</p><h2>Try it <em>right here.</em></h2></header>
+  <div class="tabs" role="tablist" aria-label="Product demo">
+    <button role="tab" id="t-desk" aria-controls="d-desk" aria-selected="true">./DESK</button>
+    <button role="tab" id="t-clash" aria-controls="d-clash" aria-selected="false">/.CLASH</button>
+    <button role="tab" id="t-lab" aria-controls="d-lab" aria-selected="false">/.LAB</button>
+  </div>
+
+  <div class="panel" id="d-desk" role="tabpanel" aria-labelledby="t-desk">
+    <p class="badge real">REAL APP · static mode, files stay in your browser</p>
+    <div class="chips" id="samples"><button data-f="welcome.md">Markdown</button><button data-f="chapter.md">Novel draft</button><button data-f="config.yaml">YAML</button><button data-f="tasks.csv">CSV</button><a id="full" href="demo/desk/" target="_blank" rel="noreferrer">Full screen ↗</a></div>
+    <div class="frame" id="frame"><button class="btn solid" id="boot">Start ./DESK</button></div>
+  </div>
+
+  <div class="panel" id="d-clash" role="tabpanel" aria-labelledby="t-clash" hidden>
+    <p class="badge">BROWSER SIMULATION · not the CLI itself. Runs locally, nothing is sent.</p>
+    <div class="split">
+      <div><label class="label" for="uri">PROXY URI (vless, vmess, trojan, ss)</label><textarea id="uri" rows="7" spellcheck="false" autocapitalize="off">vless://00000000-0000-0000-0000-000000000000@example.com:443?security=tls&amp;sni=example.com&amp;type=ws&amp;host=example.com&amp;path=%2Fws#Sample</textarea><div class="actions"><button class="btn solid sm" id="convert">Convert</button></div></div>
+      <div><p class="label">MIHOMO PROXY (YAML)</p><pre id="yaml" aria-live="polite"></pre><button class="btn sm" id="copyYaml">Salin</button></div>
+    </div>
+  </div>
+
+  <div class="panel" id="d-lab" role="tabpanel" aria-labelledby="t-lab" hidden>
+    <p class="badge">SIMULATION · sample data, no real repository is touched.</p>
+    <pre class="console" id="labOut" aria-live="polite"></pre>
+    <div class="chips" id="labKeys"></div>
+  </div>
+</section>
+
+<section class="section" id="about">
+  <header class="head reveal"><p class="label">03 / ABOUT</p><h2>A little <em>about me.</em></h2></header>
+  <div class="about reveal">
+    <blockquote>Curiosity is the starting point. Building something that works, and feels right to use, is the goal.</blockquote>
+    <div><p>I enjoy turning ideas into practical digital experiences, somewhere between development, interface craft, Android experimentation, and open-source tooling.</p>
+    <dl><dt>BASED IN</dt><dd data-profile="location">Indonesia</dd><dt>FOCUS</dt><dd data-profile="focus">Software · UI/UX · Open source</dd><dt>STACK</dt><dd>Python · JavaScript · HTML · CSS · Shell</dd><dt>PLATFORMS</dt><dd>Android · Termux · Linux · GitHub</dd><dt>WORKFLOW</dt><dd>Research · Prototype · Test · Iterate</dd></dl></div>
+  </div>
+</section>
+
+<section class="section contact" id="contact">
+  <p class="label">04 / CONTACT</p>
+  <h2>Have an idea? <em>Let's make it real.</em></h2>
+  <p>Open to thoughtful collaborations, useful projects, and conversations about building better tools.</p>
+  <div class="actions"><a class="btn solid" data-link="email" href="mailto:nexterade@gmail.com">Send an email</a><a class="btn" data-link="github" href="https://github.com/nexterade" target="_blank" rel="noreferrer">GitHub profile ↗</a></div>
+</section>
+<footer><span>HIKARI <i>./</i>HUB</span><span>DESIGNED TO BE LIGHT. BUILT TO BE USEFUL.</span><span>© <span id="year"></span> <b data-profile="name">NEXTERADE</b></span></footer>
+</main>
 </div>
-<script src="config.js"></script><script src="app.js"></script><script src="v13.js"></script>
+<nav class="dock" aria-label="Main"><a class="dock-link" href="#home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/></svg><span>Overview</span></a><a class="dock-link" href="#products"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v14H4zM4 10h16"/></svg><span>Products</span></a><a class="dock-link" href="#demo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l11 7-11 7z"/></svg><span>Live demo</span></a><a class="dock-link" href="#about"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-5 15-5 16 0"/></svg><span>About</span></a><a class="dock-link" href="#contact"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v12H3zM3 7l9 7 9-7"/></svg><span>Contact</span></a></nav>
+<script src="config.js"></script><script src="app.js"></script>
 </body></html>

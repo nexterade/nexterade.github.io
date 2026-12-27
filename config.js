@@ -1,4 +1,4 @@
-/* Edit this file to personalize the portfolio. No build step required. */
+/* Edit this file to personalize the page. No build step required. */
 window.HIKARI_PROFILE = {
   profile: {
     name: "NEXTERADE",

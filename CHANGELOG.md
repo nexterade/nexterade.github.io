@@ -1,0 +1,19 @@
+# Changelog
+
+## [2.0.0] - 2026-12-27
+### Changed
+- Rebrand: HIKARI ./DESK LITE is now HIKARI ./HUB PRO, with the ▸_ logo.
+- Rewritten layout: Overview, Products, Live demo, About, Contact.
+- Accent, theme, volume, command palette and terminal moved into top dropdown panels.
+- Fonts are bundled; no request to Google Fonts.
+- Phones use a bottom navigation bar instead of the hamburger menu.
+
+### Added
+- Live demo: the real DESK app (static mode), a CLASH URI converter simulation, a LAB console simulation.
+- Light, Dark and Auto theme.
+
+### Fixed
+- Project preview removed the copy button and left a dead button.
+- The mobile sidebar did not close on an outside tap.
+- The floating toolbar covered page content.
+- Small horizontal overflow on phones.

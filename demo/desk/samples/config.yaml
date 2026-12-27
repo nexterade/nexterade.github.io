@@ -1,0 +1,8 @@
+# Sample config (fake values)
+server:
+  host: 127.0.0.1
+  port: 8000
+features:
+  - reader
+  - editor
+  - preview

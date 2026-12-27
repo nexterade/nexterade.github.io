@@ -1,70 +1,28 @@
-# HIKARI ./DESK — LITE
+# HIKARI ./HUB — PRO
 
-A lightweight personal portfolio inspired by the HIKARI ./DESK workspace UI. Built with plain HTML, CSS, and JavaScript. No framework, build step, backend, or dependencies.
+The product page for HIKARI ./DESK, /.CLASH and /.LAB, with a live demo. Plain HTML, CSS and JavaScript: no build step.
+
+## Run locally
+```
+python -m http.server 8000
+```
+Open http://127.0.0.1:8000. The DESK demo needs a web server; it does not work from a `file://` path.
 
 ## Deploy to GitHub Pages
+Upload the whole folder, including `.nojekyll`, to the `nexterade.github.io` repository root.
 
-1. Create a GitHub repository (for example `portfolio`).
-2. Upload the contents of this folder to the repository root.
-3. Open **Settings → Pages**.
-4. Under **Build and deployment**, choose **Deploy from a branch**.
-5. Select `main` and `/ (root)`, then Save.
-6. Wait for the Pages deployment URL.
+## Edit
+- `config.js`: name, location, links, time zone
+- `index.html`: text, products and versions
+- `demo/desk/samples/`: files used by the DESK demo
 
-For a user site, name the repository `YOUR-USERNAME.github.io`.
-
-## Personalize
-
-Edit `config.js`:
-- `profile.name`
-- `profile.location`
-- `profile.focus`
-- `links.github`
-- `links.email`
-- `timeZone`
-
-Then edit `index.html` to change the biography, project descriptions, project links, toolkit, or availability status. Replace the sample project cards with your actual work before publishing.
-
-## Files
-
-- `index.html` — page structure and content
-- `style.css` — responsive theme and layout
-- `app.js` — clock, navigation, and profile config binding
-- `config.js` — personal details and social links
-- `assets/favicon.svg` — HIKARI-inspired favicon
+## Update the DESK demo
+Copy `index.html`, `reader.js`, `extras.js`, `icon.svg` and `lib/` from a new DESK release into `demo/desk/`, then update the version in `index.html`.
 
 ## Notes
-
-- Static-only portfolio. No analytics, tracking, server, or form backend.
-- Google Fonts are loaded remotely; system fallback fonts are provided.
-- The contact button uses a `mailto:` link. Update it to your real email.
-- Project descriptions and links are starter content; verify and customize them before publishing.
+- The DESK demo is the real app without its server: no folder tree and no saving into folders.
+- The CLASH and LAB demos are simulations written for this page.
+- No analytics or tracking. Product cards ask the GitHub API for stars and last update.
 
 ## License
-
-MIT. See `LICENSE`.
-
-
-## Motion & interaction
-- Scroll-triggered reveal transitions with staggered timing
-- Hero ambient glow, floating mark, and drifting orbit rings
-- Subtle pointer-based hero depth and project-card 3D tilt (desktop)
-- Layered hover states, button sheen, card highlight, and toolkit feedback
-- Sticky topbar glass treatment on scroll
-- Respects `prefers-reduced-motion`; touch devices avoid pointer-only effects
-
-
-## v1.2 — Cinematic motion
-- Thin scroll progress indicator with HIKARI gradient
-- Ambient pointer aura and project-card spotlight (desktop)
-- Magnetic micro-interactions for primary actions
-- Section focus transitions and animated contact gradient
-- Additional layered hover states and subtle scroll-linked depth
-- No GSAP, no runtime dependency, no scroll hijacking
-
-## v1.3 — Premium Workspace
-- Intro HIKARI, transisi antar-section, command palette (Ctrl+K), terminal overlay
-- Preview proyek, suara opsional (default mati), warna aksen
-- File baru: `v13.js`, `v13.css`
-- Card HIKARI /.LAB
-\n## v1.4 — Real Content\n- Card DESK, /.CLASH, /.LAB dengan banner, cara pasang, dan data GitHub\n- Link langsung: `#desk`, `#clash`, `#lab`\n- Email dan meta Open Graph\n
+MIT, see `LICENSE`. Bundled fonts: OFL (`assets/fonts/OFL.txt`). DESK demo libraries: `demo/desk/THIRD_PARTY_NOTICES.md`.
