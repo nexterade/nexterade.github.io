@@ -22,6 +22,7 @@ Copy `index.html`, `reader.js`, `extras.js`, `icon.svg` and `lib/` from a new DE
 ## Notes
 - The DESK demo is the real app without its server: no folder tree and no saving into folders.
 - The CLASH and LAB demos are simulations written for this page.
+- The hero loads DM Sans and DM Mono from Google Fonts; other fonts are bundled.
 - No analytics or tracking. Product cards ask the GitHub API for stars and last update.
 
 ## License

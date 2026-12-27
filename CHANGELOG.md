@@ -1,5 +1,9 @@
 # Changelog
 
+## [2.0.1] - 2026-12-27
+### Changed
+- The hero is the v1.4 design again (owner preference). It stays dark in the Light theme and loads DM Sans and DM Mono from Google Fonts, with the bundled fonts as fallback.
+
 ## [2.0.0] - 2026-12-27
 ### Changed
 - Rebrand: HIKARI ./DESK LITE is now HIKARI ./HUB PRO, with the ▸_ logo.

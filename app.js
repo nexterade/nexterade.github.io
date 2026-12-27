@@ -13,7 +13,7 @@
   $$('[data-link]').forEach(el => { const v = links[el.dataset.link]; if (v) el.href = v; });
   $('#year').textContent = new Date().getFullYear();
   const zone = cfg.timeZone || 'Asia/Jakarta';
-  const tick = () => $('#clock').textContent = new Intl.DateTimeFormat('en-GB', { hour: '2-digit', minute: '2-digit', timeZone: zone }).format(new Date());
+  const tick = () => { const t = new Intl.DateTimeFormat('en-GB', { hour: '2-digit', minute: '2-digit', timeZone: zone }).format(new Date()); $('#clock').textContent = t; $('#localTime').textContent = t + ' WIB'; };
   tick(); setInterval(tick, 10000);
 
   // Reveal, progress bar, active section
@@ -36,6 +36,16 @@
     const r = c.getBoundingClientRect(); c.style.setProperty('--x', e.clientX - r.left + 'px'); c.style.setProperty('--y', e.clientY - r.top + 'px');
   }, { passive: true }));
   const go = id => { document.getElementById(id)?.scrollIntoView(); history.replaceState(null, '', '#' + id); };
+
+  // Hero depth follows the pointer (mouse only)
+  if (!still && matchMedia('(hover: hover) and (pointer: fine)').matches) {
+    const hero = $('.hero'), visual = $('.hero-visual');
+    hero.addEventListener('pointermove', e => {
+      const r = hero.getBoundingClientRect();
+      visual.style.translate = `${((e.clientX - r.left) / r.width - .5) * 8}px ${((e.clientY - r.top) / r.height - .5) * 8}px`;
+    }, { passive: true });
+    hero.addEventListener('pointerleave', () => { visual.style.translate = ''; });
+  }
 
   // Dropdown panels: only one open, never blocks the page
   const panels = ['#tools', '#palette', '#terminal'].map($), toolsBtn = $('#toolsBtn');
