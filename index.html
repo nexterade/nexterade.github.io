@@ -7,7 +7,7 @@
 <meta name="description" content="HIKARI ./HUB: tools by NEXTERADE that run on your own device. Try them live.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="HIKARI ./HUB — NEXTERADE">
-<meta property="og:description" content="HIKARI ./DESK, /.CLASH, dan /.LAB: tool yang jalan di perangkat sendiri.">
+<meta property="og:description" content="HIKARI ./DESK, /.CLASH, dan /.LAB: tools that run on your own device.">
 <meta property="og:url" content="https://nexterade.github.io/">
 <meta property="og:image" content="https://nexterade.github.io/assets/desk.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -18,6 +18,7 @@
 <link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="hero.css">
 <link rel="stylesheet" href="fx.css">
+<link rel="stylesheet" href="deck.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -44,18 +45,18 @@
 </div></div>
 </div>
 <div class="drop wide" id="palette" role="dialog" aria-label="Command palette" hidden>
-  <input id="cmdIn" placeholder="Cari perintah…" aria-label="Cari perintah" autocomplete="off"><div id="cmdList"></div>
+  <input id="cmdIn" placeholder="Search commands…" aria-label="Search commands" autocomplete="off"><div id="cmdList"></div>
 </div>
 <div class="drop wide" id="terminal" role="dialog" aria-label="Terminal" hidden>
-  <p class="label">hikari://terminal</p><div id="termOut" aria-live="polite">Ketik help
-</div><input id="termIn" aria-label="Perintah terminal" autocomplete="off" autocapitalize="off" spellcheck="false">
+  <p class="label">hikari://terminal</p><div id="termOut" aria-live="polite">Type help
+</div><input id="termIn" aria-label="Terminal command" autocomplete="off" autocapitalize="off" spellcheck="false">
 </div>
 
 <div class="shell">
 <aside class="sidebar">
   <p class="label">WORKSPACE</p>
   <nav aria-label="Main"><a class="side-link" href="#home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/></svg><span>Overview</span></a><a class="side-link" href="#products"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v14H4zM4 10h16"/></svg><span>Products</span></a><a class="side-link" href="#demo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l11 7-11 7z"/></svg><span>Live demo</span></a><a class="side-link" href="#about"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-5 15-5 16 0"/></svg><span>About</span></a><a class="side-link" href="#contact"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v12H3zM3 7l9 7 9-7"/></svg><span>Contact</span></a></nav>
-  <div class="side-foot"><span>HIKARI ./HUB</span><span>v2.1.0</span></div>
+  <div class="side-foot"><span>HIKARI ./HUB</span><span>v2.2.0</span></div>
 </aside>
 
 <main id="main">
@@ -63,7 +64,7 @@
       <div class="hero-copy">
         <div class="eyebrow"><span class="tiny-pulse"></span> PERSONAL WORKSPACE <span class="eyebrow-line"></span> <span>001 — 2026</span></div>
         <p class="hero-kicker">INDEPENDENT DEVELOPER / DIGITAL MAKER</p>
-        <h1>Building useful<br>things for the <em>digital world.</em></h1>
+        <h1>Building useful<br>things for the <em class="morph" data-words="digital world.|open web.|terminal.|unknown realm.">digital world.</em></h1>
         <p class="hero-intro">I'm <strong data-profile="name">NEXTERADE</strong> — an independent maker exploring software, interface design, automation, and practical tools. This is my corner of the internet.</p>
         <div class="hero-actions"><a class="btn-primary" href="#projects">Explore projects <span>↗</span></a><a class="btn-quiet" href="#contact">Get in touch <span>→</span></a></div>
       </div>
@@ -75,25 +76,25 @@
         <div class="float-chip chip-bottom"><span>✳</span> CREATE / ITERATE / IMPROVE</div>
         <div class="visual-index">HK—001 <span>FIG. 01</span></div>
       </div>
-      <div class="hero-bottom"><span>SCROLL TO EXPLORE</span><span class="scroll-line"></span><span>BOGOR, ID <b id="localTime">GMT+7</b></span></div>
+      <div class="hero-bottom"><span>SCROLL TO EXPLORE</span><span class="scroll-line"></span><span>UNKNOWN DIMENSION <b id="localTime">GMT+7</b></span></div>
     </section>
 
 <section class="section" id="products">
   <header class="head reveal"><p class="label">01 / PRODUCTS</p><h2>Things I've <em>built.</em></h2></header>
   <div class="grid"><article class="card featured reveal" id="p-desk">
   <div class="card-top"><span>01 / FLAGSHIP</span><span class="ver"><i></i>v1.25.0</span></div>
-  <img class="shot" src="assets/desk.jpg" width="1200" height="600" alt="HIKARI ./DESK di desktop dan HP" loading="lazy">
+  <img class="shot" src="assets/desk.jpg" width="1200" height="600" alt="HIKARI ./DESK on desktop and phone" loading="lazy">
   <div class="card-body"><h3>HIKARI ./DESK</h3><p>Open anything, view everything. Read, write and manage files on your own device. No account, no upload.</p><p class="tags">Python · JavaScript · Android / Windows / Linux / macOS</p><p class="gh" data-repo="hikari-desk"></p>
   <div class="card-actions"><button class="btn solid sm" data-demo="desk">Live demo</button><a class="btn sm" href="https://github.com/nexterade/hikari-desk" target="_blank" rel="noreferrer">Repo ↗</a></div>
-  <details><summary>Cara pasang</summary><pre>git clone https://github.com/nexterade/hikari-desk
+  <details><summary>Install</summary><pre>git clone https://github.com/nexterade/hikari-desk
 cd hikari-desk
-python serve.py</pre><button class="btn sm copy">Salin</button></details></div>
+python serve.py</pre><button class="btn sm copy">Copy</button></details></div>
 </article><article class="card reveal" id="p-clash">
   <div class="card-top"><span>02 / NETWORKING</span><span class="ver"><i></i>v0.33.0</span></div>
   <img class="shot" src="assets/clash.jpg" width="1200" height="600" alt="Banner HIKARI /.CLASH" loading="lazy">
-  <div class="card-body"><h3>HIKARI /.CLASH</h3><p>Toolkit CLI offline untuk convert dan generate config Mihomo: satu template untuk Box for Root, Nikki, dan OpenClash.</p><p class="tags">Python · Mihomo · Termux</p><p class="gh" data-repo="hikari-clash"></p>
+  <div class="card-body"><h3>HIKARI /.CLASH</h3><p>Offline CLI toolkit to convert and generate Mihomo configs: one template for Box for Root, Nikki and OpenClash.</p><p class="tags">Python · Mihomo · Termux</p><p class="gh" data-repo="hikari-clash"></p>
   <div class="card-actions"><button class="btn solid sm" data-demo="clash">Live demo</button><a class="btn sm" href="https://github.com/nexterade/hikari-clash" target="_blank" rel="noreferrer">Repo ↗</a></div>
-  <details><summary>Cara pasang</summary><pre>git clone https://github.com/nexterade/hikari-clash</pre><button class="btn sm copy">Salin</button></details></div>
+  <details><summary>Install</summary><pre>git clone https://github.com/nexterade/hikari-clash</pre><button class="btn sm copy">Copy</button></details></div>
 </article><article class="card reveal" id="p-lab">
   <div class="card-top"><span>03 / GIT TOOLS</span><span class="ver"><i></i>v2.2.2</span></div>
   <pre class="shot term">[] H I K A R I /.LAB
@@ -101,13 +102,21 @@ v2.2.2 · 光 · OFFLINE-FIRST
 ──────────────────────
 ❯ Local Mode  ·  Git Mode
 ❯ aksi berisiko? [y/N]</pre>
-  <div class="card-body"><h3>HIKARI /.LAB</h3><p>Konsol Git/GitHub yang aman dan offline-first. Aksi berisiko selalu default N.</p><p class="tags">Python 3.10+ · stdlib · CLI</p><p class="gh" data-repo="hikari"></p>
+  <div class="card-body"><h3>HIKARI /.LAB</h3><p>A safe, offline-first Git/GitHub console. Risky actions always default to N.</p><p class="tags">Python 3.10+ · stdlib · CLI</p><p class="gh" data-repo="hikari"></p>
   <div class="card-actions"><button class="btn solid sm" data-demo="lab">Live demo</button><a class="btn sm" href="https://github.com/nexterade/hikari" target="_blank" rel="noreferrer">Repo ↗</a></div>
-  <details><summary>Cara pasang</summary><pre>git clone https://github.com/nexterade/hikari
+  <details><summary>Install</summary><pre>git clone https://github.com/nexterade/hikari
 cd hikari
 pip install .
-hikari</pre><button class="btn sm copy">Salin</button></details></div>
+hikari</pre><button class="btn sm copy">Copy</button></details></div>
 </article></div>
+  <div class="deck reveal" tabindex="0" role="group" aria-roledescription="carousel" aria-label="Project cards">
+<a class="deck-card c0" href="#p-desk" draggable="false"><img src="assets/desk.jpg" alt="" loading="lazy" draggable="false"><span><strong>HIKARI ./DESK</strong>Files and editor</span></a>
+<a class="deck-card c1" href="#p-clash" draggable="false"><img src="assets/clash.jpg" alt="" loading="lazy" draggable="false"><span><strong>HIKARI /.CLASH</strong>Mihomo configs</span></a>
+<a class="deck-card c2" href="#p-lab" draggable="false"><b aria-hidden="true">▸_</b><span><strong>HIKARI /.LAB</strong>Git console</span></a>
+<a class="deck-card c3" href="#home" draggable="false"><b aria-hidden="true">▸_</b><span><strong>HIKARI ./HUB</strong>This site</span></a>
+<a class="deck-card c4" href="https://github.com/nexterade/hikari-mihomo-dashboard" draggable="false" target="_blank" rel="noreferrer"><b aria-hidden="true">▸_</b><span><strong>Mihomo Dashboard</strong>Traffic stats</span></a>
+  </div>
+  <div class="deck-nav"><button class="btn sm" data-step="-1">Previous</button><p>Drag, scroll or use the arrow keys</p><button class="btn sm" data-step="1">Next</button></div>
   <p class="note">Some projects are still evolving. Documentation and repositories are the source of truth.</p>
 </section>
 
@@ -129,7 +138,7 @@ hikari</pre><button class="btn sm copy">Salin</button></details></div>
     <p class="badge">BROWSER SIMULATION · not the CLI itself. Runs locally, nothing is sent.</p>
     <div class="split">
       <div><label class="label" for="uri">PROXY URI (vless, vmess, trojan, ss)</label><textarea id="uri" rows="7" spellcheck="false" autocapitalize="off">vless://00000000-0000-0000-0000-000000000000@example.com:443?security=tls&amp;sni=example.com&amp;type=ws&amp;host=example.com&amp;path=%2Fws#Sample</textarea><div class="actions"><button class="btn solid sm" id="convert">Convert</button></div></div>
-      <div><p class="label">MIHOMO PROXY (YAML)</p><pre id="yaml" aria-live="polite"></pre><button class="btn sm" id="copyYaml">Salin</button></div>
+      <div><p class="label">MIHOMO PROXY (YAML)</p><pre id="yaml" aria-live="polite"></pre><button class="btn sm" id="copyYaml">Copy</button></div>
     </div>
   </div>
 
@@ -145,7 +154,7 @@ hikari</pre><button class="btn sm copy">Salin</button></details></div>
   <div class="about reveal">
     <blockquote>Curiosity is the starting point. Building something that works, and feels right to use, is the goal.</blockquote>
     <div><p>I enjoy turning ideas into practical digital experiences, somewhere between development, interface craft, Android experimentation, and open-source tooling.</p>
-    <dl><dt>BASED IN</dt><dd data-profile="location">Indonesia</dd><dt>FOCUS</dt><dd data-profile="focus">Software · UI/UX · Open source</dd><dt>STACK</dt><dd>Python · JavaScript · HTML · CSS · Shell</dd><dt>PLATFORMS</dt><dd>Android · Termux · Linux · GitHub</dd><dt>WORKFLOW</dt><dd>Research · Prototype · Test · Iterate</dd></dl></div>
+    <dl><dt>BASED IN</dt><dd data-profile="location">Unknown Dimension</dd><dt>FOCUS</dt><dd data-profile="focus">Software · UI/UX · Open source</dd><dt>STACK</dt><dd>Python · JavaScript · HTML · CSS · Shell</dd><dt>PLATFORMS</dt><dd>Android · Termux · Linux · GitHub</dd><dt>WORKFLOW</dt><dd>Research · Prototype · Test · Iterate</dd></dl></div>
   </div>
 </section>
 
@@ -159,5 +168,5 @@ hikari</pre><button class="btn sm copy">Salin</button></details></div>
 </main>
 </div>
 <nav class="dock" aria-label="Main"><a class="dock-link" href="#home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/></svg><span>Overview</span></a><a class="dock-link" href="#products"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v14H4zM4 10h16"/></svg><span>Products</span></a><a class="dock-link" href="#demo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l11 7-11 7z"/></svg><span>Live demo</span></a><a class="dock-link" href="#about"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-5 15-5 16 0"/></svg><span>About</span></a><a class="dock-link" href="#contact"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v12H3zM3 7l9 7 9-7"/></svg><span>Contact</span></a></nav>
-<script src="config.js"></script><script src="app.js"></script><script src="fx.js"></script>
+<script src="config.js"></script><script src="app.js"></script><script src="fx.js"></script><script src="deck.js"></script>
 </body></html>

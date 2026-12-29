@@ -22,6 +22,8 @@ Copy `index.html`, `reader.js`, `extras.js`, `icon.svg` and `lib/` from a new DE
 ## Effects
 - `fx.js` / `fx.css`: menu animation, gradual blur and parallax. Blur strength and layer count are at the top of `fx.js`.
 
+- `deck.js` / `deck.css`: card carousel and headline morph. Cards are in `index.html`; morph phrases are in its `data-words`.
+
 ## Notes
 - The DESK demo is the real app without its server: no folder tree and no saving into folders.
 - The CLASH and LAB demos are simulations written for this page.

@@ -5,8 +5,8 @@
   const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const store = { get(k) { try { return localStorage.getItem(k); } catch { return null; } }, set(k, v) { try { localStorage.setItem(k, v); } catch {} } };
   const copy = (text, btn) => {
-    const done = t => { btn.textContent = t; setTimeout(() => btn.textContent = 'Salin', 1600); };
-    navigator.clipboard ? navigator.clipboard.writeText(text).then(() => done('Tersalin ✓'), () => done('Salin manual')) : done('Salin manual');
+    const done = t => { btn.textContent = t; setTimeout(() => btn.textContent = 'Copy', 1600); };
+    navigator.clipboard ? navigator.clipboard.writeText(text).then(() => done('Copied ✓'), () => done('Copy manually')) : done('Copy manually');
   };
 
   $$('[data-profile]').forEach(el => { const v = cfg.profile?.[el.dataset.profile]; if (v) el.textContent = v; });
@@ -69,7 +69,7 @@
 
   // Accent, theme, volume
   const COLORS = [['Lime', '#c5ee34'], ['Cyan', '#4fd8e8'], ['Sakura', '#ff8fc7'], ['Amber', '#ffc247'], ['Violet', '#b49bff']];
-  const custom = Object.assign(document.createElement('input'), { type: 'color', ariaLabel: 'Warna sendiri' });
+  const custom = Object.assign(document.createElement('input'), { type: 'color', ariaLabel: 'Custom color' });
   const setAccent = c => {
     if (!/^#[0-9a-f]{6}$/i.test(c)) c = COLORS[0][1];
     root.style.setProperty('--accent', c); custom.value = c;
@@ -107,7 +107,7 @@
       o.connect(g).connect(audio.destination); o.start(); o.stop(t + .07);
     } catch {}
   };
-  const showVolume = () => { $('#vol').value = volume; $('#volOut').textContent = volume ? volume + '%' : 'mati'; };
+  const showVolume = () => { $('#vol').value = volume; $('#volOut').textContent = volume ? volume + '%' : 'off'; };
   $('#vol').oninput = e => { volume = +e.target.value; store.set('hub-volume', volume); showVolume(); };
   $('#vol').onchange = beep; showVolume();
   document.addEventListener('click', e => { if (e.target.closest('a,button')) beep(); });
@@ -149,10 +149,10 @@
   const unquote = s => { try { return decodeURIComponent(s); } catch { return s; } };
   function parse(raw) {
     const uri = raw.trim(), scheme = uri.split('://')[0].toLowerCase();
-    if (!['vless', 'vmess', 'trojan', 'ss'].includes(scheme)) throw Error('Skema harus vless, vmess, trojan, atau ss.');
+    if (!['vless', 'vmess', 'trojan', 'ss'].includes(scheme)) throw Error('Scheme must be vless, vmess, trojan or ss.');
     let p, net = 'tcp', host = '', path = '';
     if (scheme === 'vmess') {
-      let j; try { j = JSON.parse(decode64(uri.slice(8).split('#')[0])); } catch { throw Error('Isi vmess bukan base64 JSON yang valid.'); }
+      let j; try { j = JSON.parse(decode64(uri.slice(8).split('#')[0])); } catch { throw Error('The vmess body is not valid base64 JSON.'); }
       p = { name: j.ps || 'vmess', type: 'vmess', server: j.add, port: Number(j.port), uuid: j.id, alterId: Number(j.aid) || 0, cipher: j.scy || 'auto', udp: true };
       if (j.tls === 'tls') { p.tls = true; if (j.sni) p.servername = j.sni; }
       net = j.net || 'tcp'; host = j.host || ''; path = j.path || '';
@@ -160,19 +160,19 @@
       let body = uri.slice(scheme.length + 3);
       const hash = body.indexOf('#'), name = hash < 0 ? scheme : unquote(body.slice(hash + 1)) || scheme;
       if (hash >= 0) body = body.slice(0, hash);
-      if (scheme === 'ss' && !body.includes('@')) { try { body = decode64(body.split('?')[0]); } catch { throw Error('Isi ss bukan base64 yang valid.'); } }
+      if (scheme === 'ss' && !body.includes('@')) { try { body = decode64(body.split('?')[0]); } catch { throw Error('The ss body is not valid base64.'); } }
       const at = body.lastIndexOf('@');
-      if (at < 0) throw Error('Bagian user@server tidak ada.');
+      if (at < 0) throw Error('The user@server part is missing.');
       let user = unquote(body.slice(0, at));
       const [addr, query = ''] = body.slice(at + 1).split('?');
       const m = addr.replace(/\/$/, '').match(/^(\[[^\]]+\]|[^:]+):(\d+)$/);
-      if (!m) throw Error('Server dan port harus berbentuk server:port.');
+      if (!m) throw Error('Server and port must look like server:port.');
       const q = new URLSearchParams(query);
       p = { name, type: scheme, server: m[1].replace(/^\[|\]$/g, ''), port: Number(m[2]) };
       if (scheme === 'ss') {
-        if (!user.includes(':')) { try { user = decode64(user); } catch { throw Error('Metode dan password ss tidak terbaca.'); } }
+        if (!user.includes(':')) { try { user = decode64(user); } catch { throw Error('Cannot read the ss method and password.'); } }
         const c = user.indexOf(':');
-        if (c < 1) throw Error('ss butuh metode:password.');
+        if (c < 1) throw Error('ss needs method:password.');
         p.cipher = user.slice(0, c); p.password = user.slice(c + 1); p.udp = true;
       } else {
         p[scheme === 'vless' ? 'uuid' : 'password'] = user; p.udp = true;
@@ -184,12 +184,12 @@
         net = q.get('type') || 'tcp'; host = q.get('host') || ''; path = q.get('path') || q.get('serviceName') || '';
       }
     }
-    if (!p.server) throw Error('Server kosong.');
-    if (!(p.port >= 1 && p.port <= 65535)) throw Error('Port harus 1 sampai 65535.');
-    if ((p.type === 'vless' || p.type === 'vmess') && !p.uuid) throw Error('UUID kosong.');
-    if (p.type === 'trojan' && !p.password) throw Error('Password kosong.');
+    if (!p.server) throw Error('Server is empty.');
+    if (!(p.port >= 1 && p.port <= 65535)) throw Error('Port must be 1 to 65535.');
+    if ((p.type === 'vless' || p.type === 'vmess') && !p.uuid) throw Error('UUID is empty.');
+    if (p.type === 'trojan' && !p.password) throw Error('Password is empty.');
     if (p.type !== 'ss') {
-      if (!['tcp', 'ws', 'grpc'].includes(net)) throw Error('Demo ini hanya mendukung tcp, ws, dan grpc.');
+      if (!['tcp', 'ws', 'grpc'].includes(net)) throw Error('This demo supports only tcp, ws and grpc.');
       if (net !== 'tcp') p.network = net;
       if (net === 'ws') p['ws-opts'] = host ? { path: path || '/', headers: { Host: host } } : { path: path || '/' };
       if (net === 'grpc') p['grpc-opts'] = { 'grpc-service-name': path };
@@ -209,13 +209,13 @@
   // LAB: scripted console where risky actions default to No
   const MENUS = {
     main: [['1', 'Local mode', () => menu('local', '')], ['2', 'Git mode', () => menu('git', '')]],
-    local: [['s', 'Status', () => menu('local', 'branch main · 2 file berubah (contoh)')], ['l', 'Log', () => menu('local', 'a1f3 docs: update\n9c2e fix: sidebar (contoh)')], ['b', 'Kembali', () => menu('main', '')]],
-    git: [['c', 'Commit', () => menu('git', 'commit dibuat (simulasi)')], ['p', 'Push', ask], ['b', 'Kembali', () => menu('main', '')]],
-    ask: [['y', 'Ya', () => menu('git', 'push dijalankan (simulasi)')], ['n', 'Tidak', cancel], ['Enter', 'Default', cancel]]
+    local: [['s', 'Status', () => menu('local', 'branch main · 2 files changed (sample)')], ['l', 'Log', () => menu('local', 'a1f3 docs: update\n9c2e fix: sidebar (sample)')], ['b', 'Back', () => menu('main', '')]],
+    git: [['c', 'Commit', () => menu('git', 'commit created (simulation)')], ['p', 'Push', ask], ['b', 'Back', () => menu('main', '')]],
+    ask: [['y', 'Yes', () => menu('git', 'push done (simulation)')], ['n', 'No', cancel], ['Enter', 'Default', cancel]]
   };
-  const TITLE = { main: 'Menu utama', local: 'Local mode', git: 'Git mode', ask: 'Push ke remote? [y/N]' };
-  function ask() { menu('ask', 'Aksi berisiko.'); }
-  function cancel() { menu('git', 'Dibatalkan. Tidak ada yang berubah.'); }
+  const TITLE = { main: 'Main menu', local: 'Local mode', git: 'Git mode', ask: 'Push to remote? [y/N]' };
+  function ask() { menu('ask', 'Risky action.'); }
+  function cancel() { menu('git', 'Cancelled. Nothing changed.'); }
   function menu(name, msg) {
     $('#labOut').textContent = `[] H I K A R I /.LAB\n──────────────────────\n${msg ? msg + '\n\n' : ''}${TITLE[name]}\n${MENUS[name].map(m => `  ${m[0]}) ${m[1]}`).join('\n')}\n❯ `;
     $('#labKeys').replaceChildren(...MENUS[name].map(([key, label, run]) => {
@@ -227,7 +227,7 @@
 
   // Command palette
   const commands = [
-    ...[['home', 'Overview'], ['products', 'Products'], ['demo', 'Live demo'], ['about', 'About'], ['contact', 'Contact']].map(([id, n]) => ['Buka ' + n, () => go(id)]),
+    ...[['home', 'Overview'], ['products', 'Products'], ['demo', 'Live demo'], ['about', 'About'], ['contact', 'Contact']].map(([id, n]) => ['Open ' + n, () => go(id)]),
     ['Demo ./DESK', () => demo('desk')], ['Demo /.CLASH', () => demo('clash')], ['Demo /.LAB', () => demo('lab')],
     ['Terminal', () => openTerm()],
     ['GitHub', () => window.open(links.github, '_blank', 'noopener')]
@@ -271,7 +271,7 @@
       const r = await fetch('https://api.github.com/repos/nexterade/' + el.dataset.repo);
       if (!r.ok) return;
       const d = await r.json();
-      el.textContent = `★ ${d.stargazers_count} · diperbarui ${new Date(d.pushed_at).toLocaleDateString('id-ID')}`;
+      el.textContent = `★ ${d.stargazers_count} · updated ${new Date(d.pushed_at).toLocaleDateString('en-GB')}`;
     } catch {}
   });
 

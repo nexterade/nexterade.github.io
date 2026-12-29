@@ -1,5 +1,17 @@
 # Changelog
 
+## [2.2.0] - 2026-12-29
+### Added
+- Card carousel in Products: drag, scroll, arrow keys or buttons.
+- The "digital world." headline now morphs between phrases.
+
+### Changed
+- All site text is in English.
+- Location now reads "Unknown Dimension".
+
+### Removed
+- Unused `v13.js` and `v13.css`.
+
 ## [2.1.0] - 2026-12-29
 ### Added
 - Gradual blur at the bottom edge of the screen.
