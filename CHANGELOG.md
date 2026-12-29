@@ -1,5 +1,13 @@
 # Changelog
 
+## [2.1.0] - 2026-12-29
+### Added
+- Gradual blur at the bottom edge of the screen.
+- Scroll parallax on the hero layers and section headings (off when reduced motion is on).
+
+### Changed
+- New animated menu button and full-screen menu replace the top-right dropdown. Theme (Light, Dark, Auto) comes first; accent, volume, command palette and terminal are still there.
+
 ## [2.0.1] - 2026-12-27
 ### Changed
 - The hero is the v1.4 design again (owner preference). It stays dark in the Light theme and loads DM Sans and DM Mono from Google Fonts, with the bundled fonts as fallback.

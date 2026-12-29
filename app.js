@@ -48,14 +48,20 @@
   }
 
   // Dropdown panels: only one open, never blocks the page
-  const panels = ['#tools', '#palette', '#terminal'].map($), toolsBtn = $('#toolsBtn');
+  const menuEl = $('#tools'), panels = ['#palette', '#terminal'].map($), toolsBtn = $('#toolsBtn');
+  const behind = ['.topbar', '.shell', '.dock'].map($);
   const show = p => {
+    const open = p === menuEl;
+    menuEl.classList.toggle('open', open); menuEl.inert = !open;
+    behind.forEach(el => el.inert = open);
+    root.style.overflow = open ? 'hidden' : '';
     panels.forEach(x => x.hidden = x !== p);
     toolsBtn.setAttribute('aria-expanded', !!p);
   };
-  const anyOpen = () => panels.some(p => !p.hidden);
-  toolsBtn.onclick = () => show(anyOpen() ? null : $('#tools'));
-  document.addEventListener('pointerdown', e => { if (anyOpen() && !e.target.closest('.drop,#toolsBtn')) show(null); });
+  const anyOpen = () => menuEl.classList.contains('open') || panels.some(p => !p.hidden);
+  toolsBtn.onclick = () => { if (anyOpen()) return show(null); show(menuEl); $('#menuClose').focus({ preventScroll: true }); };
+  $('#menuClose').onclick = () => { show(null); toolsBtn.focus({ preventScroll: true }); };
+  document.addEventListener('pointerdown', e => { if (anyOpen() && !e.target.closest('#tools,.drop,#toolsBtn')) show(null); });
   addEventListener('keydown', e => {
     if (e.key === 'Escape' && anyOpen()) { show(null); toolsBtn.focus(); }
     if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') { e.preventDefault(); openPalette(); }

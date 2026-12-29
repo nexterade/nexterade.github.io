@@ -2,7 +2,7 @@
 window.HIKARI_PROFILE = {
   profile: {
     name: "NEXTERADE",
-    location: "Unknown, Dimension",
+    location: "Bogor, Indonesia",
     focus: "Software · UI/UX · Open source"
   },
   links: {

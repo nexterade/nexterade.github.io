@@ -19,6 +19,9 @@ Upload the whole folder, including `.nojekyll`, to the `nexterade.github.io` rep
 ## Update the DESK demo
 Copy `index.html`, `reader.js`, `extras.js`, `icon.svg` and `lib/` from a new DESK release into `demo/desk/`, then update the version in `index.html`.
 
+## Effects
+- `fx.js` / `fx.css`: menu animation, gradual blur and parallax. Blur strength and layer count are at the top of `fx.js`.
+
 ## Notes
 - The DESK demo is the real app without its server: no folder tree and no saving into folders.
 - The CLASH and LAB demos are simulations written for this page.
@@ -26,4 +29,4 @@ Copy `index.html`, `reader.js`, `extras.js`, `icon.svg` and `lib/` from a new DE
 - No analytics or tracking. Product cards ask the GitHub API for stars and last update.
 
 ## License
-MIT, see `LICENSE`. Bundled fonts: OFL (`assets/fonts/OFL.txt`). DESK demo libraries: `demo/desk/THIRD_PARTY_NOTICES.md`.
+MIT, see `LICENSE`. Bundled fonts: OFL (`assets/fonts/OFL.txt`). Menu animation and gradual blur: `THIRD_PARTY_NOTICES.md`. DESK demo libraries: `demo/desk/THIRD_PARTY_NOTICES.md`.

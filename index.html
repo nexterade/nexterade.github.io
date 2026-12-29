@@ -17,6 +17,7 @@
 <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="hero.css">
+<link rel="stylesheet" href="fx.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -24,18 +25,23 @@
 <header class="topbar">
   <a class="brand" href="#home" aria-label="HIKARI Hub home"><svg class="logo" viewBox="0 0 132 96" aria-hidden="true"><path class="bar" d="M76 72h48v16H76z"/><path class="tri" d="M8 8l60 40-60 40z"/></svg><span>HIKARI <i>./</i>HUB</span><em>PRO</em></a>
   <span class="clock" id="clock"></span>
-  <button class="icon-btn" id="toolsBtn" aria-label="Tools" aria-expanded="false" aria-controls="tools"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2.5"/><circle cx="15" cy="17" r="2.5"/></svg></button>
+  <button class="burger" id="toolsBtn" aria-label="Open menu" aria-expanded="false" aria-controls="tools"><i></i><i></i><i></i></button>
 </header>
 
-<div class="drop" id="tools" role="group" aria-label="Tools" hidden>
-  <p class="label">ACCENT</p>
-  <div class="swatches" id="swatches"></div>
+<div class="menu" id="tools" role="dialog" aria-modal="true" aria-label="Menu" inert>
+<div class="bands" aria-hidden="true"><i></i><i></i><i></i></div>
+<button class="menu-close" id="menuClose" aria-label="Close menu"><i></i><i></i></button>
+<div class="menu-body"><div class="menu-list">
   <p class="label">THEME</p>
   <div class="seg" id="themeSeg"><button data-t="light">Light</button><button data-t="dark">Dark</button><button data-t="auto">Auto</button></div>
+
+  <p class="label">ACCENT</p>
+  <div class="swatches" id="swatches"></div>
   <label class="label" for="vol">VOLUME <output id="volOut"></output></label>
   <input type="range" id="vol" min="0" max="100" step="5">
   <button class="row" id="bCmd">Command palette <kbd>Ctrl K</kbd></button>
   <button class="row" id="bTerm">Terminal <kbd>~/</kbd></button>
+</div></div>
 </div>
 <div class="drop wide" id="palette" role="dialog" aria-label="Command palette" hidden>
   <input id="cmdIn" placeholder="Cari perintah…" aria-label="Cari perintah" autocomplete="off"><div id="cmdList"></div>
@@ -49,7 +55,7 @@
 <aside class="sidebar">
   <p class="label">WORKSPACE</p>
   <nav aria-label="Main"><a class="side-link" href="#home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/></svg><span>Overview</span></a><a class="side-link" href="#products"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v14H4zM4 10h16"/></svg><span>Products</span></a><a class="side-link" href="#demo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l11 7-11 7z"/></svg><span>Live demo</span></a><a class="side-link" href="#about"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-5 15-5 16 0"/></svg><span>About</span></a><a class="side-link" href="#contact"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v12H3zM3 7l9 7 9-7"/></svg><span>Contact</span></a></nav>
-  <div class="side-foot"><span>HIKARI ./HUB</span><span>v2.0.1</span></div>
+  <div class="side-foot"><span>HIKARI ./HUB</span><span>v2.1.0</span></div>
 </aside>
 
 <main id="main">
@@ -69,7 +75,7 @@
         <div class="float-chip chip-bottom"><span>✳</span> CREATE / ITERATE / IMPROVE</div>
         <div class="visual-index">HK—001 <span>FIG. 01</span></div>
       </div>
-      <div class="hero-bottom"><span>SCROLL TO EXPLORE</span><span class="scroll-line"></span><span>UNKNOWN, DIMENSION <b id="localTime">GMT+7</b></span></div>
+      <div class="hero-bottom"><span>SCROLL TO EXPLORE</span><span class="scroll-line"></span><span>BOGOR, ID <b id="localTime">GMT+7</b></span></div>
     </section>
 
 <section class="section" id="products">
@@ -153,5 +159,5 @@ hikari</pre><button class="btn sm copy">Salin</button></details></div>
 </main>
 </div>
 <nav class="dock" aria-label="Main"><a class="dock-link" href="#home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/></svg><span>Overview</span></a><a class="dock-link" href="#products"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v14H4zM4 10h16"/></svg><span>Products</span></a><a class="dock-link" href="#demo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l11 7-11 7z"/></svg><span>Live demo</span></a><a class="dock-link" href="#about"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-5 15-5 16 0"/></svg><span>About</span></a><a class="dock-link" href="#contact"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v12H3zM3 7l9 7 9-7"/></svg><span>Contact</span></a></nav>
-<script src="config.js"></script><script src="app.js"></script>
+<script src="config.js"></script><script src="app.js"></script><script src="fx.js"></script>
 </body></html>
