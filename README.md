@@ -1,6 +1,6 @@
 # HIKARI ./HUB — PRO
 
-The product page for HIKARI ./DESK, /.CLASH and /.LAB, with a live demo. Plain HTML, CSS and JavaScript: no build step.
+The product page for HIKARI ./DESK, ./GLOSSARY, /.CLASH, ./GIT and ./GHOST, with a live demo. Plain HTML, CSS and JavaScript: no build step.
 
 ## Run locally
 ```
@@ -26,7 +26,7 @@ Copy `index.html`, `reader.js`, `extras.js`, `icon.svg` and `lib/` from a new DE
 
 ## Notes
 - The DESK demo is the real app without its server: no folder tree and no saving into folders.
-- The CLASH and LAB demos are simulations written for this page.
+- The CLASH and GIT demos are simulations written for this page.
 - The hero loads DM Sans and DM Mono from Google Fonts; other fonts are bundled.
 - No analytics or tracking. Product cards ask the GitHub API for stars and last update.
 

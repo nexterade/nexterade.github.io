@@ -1,11 +1,11 @@
 /* Hero from v1.4. It stays dark in every theme. */
-.hero{--bg:#101216;--panel:#15181d;--line:#292e36;--text:#e9ecef;--muted:#8a929e;--lime:var(--accent);--mono:"DM Mono",HKM,monospace;--sans:"DM Sans",HK,Arial,sans-serif;display:grid;background:radial-gradient(ellipse 70% 45% at 75% 5%,color-mix(in srgb,var(--accent) 7%,transparent),transparent),radial-gradient(ellipse 70% 55% at 90% 95%,#276ab51c,transparent),#101216;color:var(--text);font:14px/1.65 var(--sans);grid-template-columns:none;gap:0}
+.hero{--bg:#141414;--panel:#181818;--line:#2b2b2b;--text:#f2f2f2;--muted:#8a929e;--lime:var(--accent);--mono:"DM Mono",HKM,monospace;--sans:"DM Sans",HK,Arial,sans-serif;display:grid;background:radial-gradient(ellipse 70% 45% at 75% 5%,color-mix(in srgb,var(--accent) 7%,transparent),transparent),radial-gradient(ellipse 70% 55% at 90% 95%,#276ab51c,transparent),#141414;color:var(--text);font:14px/1.65 var(--sans);grid-template-columns:none;gap:0}
 .hero .tiny-pulse{width:6px;height:6px;background:var(--lime);border-radius:50%;display:inline-block;box-shadow:0 0 10px color-mix(in srgb,var(--lime) 50%,transparent)}
 .hero{min-height:590px;padding:83px clamp(30px,7vw,104px) 25px;position:relative;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;border-bottom:1px solid var(--line);overflow:hidden}
 .hero .hero-copy{position:relative;z-index:2;padding-bottom:38px}
 .hero .eyebrow{display:flex;align-items:center;gap:9px;color:#aab2bd;font:9px var(--mono);letter-spacing:.12em}
 .hero .tiny-pulse{width:5px;height:5px}
-.hero .eyebrow-line{height:1px;width:38px;background:#48513a;margin:0 4px}
+.hero .eyebrow-line{height:1px;width:38px;background:#244327;margin:0 4px}
 .hero .hero-kicker{font:10px var(--mono);letter-spacing:.17em;color:var(--lime);margin:42px 0 13px}
 .hero h1{font-size:clamp(42px,5.2vw,72px);line-height:1.06;letter-spacing:-.055em;margin:0;font-weight:600}
 .hero h1 em{font-style:normal;color:var(--lime)}
@@ -13,18 +13,18 @@
 .hero .hero-intro strong{color:var(--text);font-weight:600}
 .hero .hero-actions{display:flex;align-items:center;gap:12px}
 .hero .btn-primary,.hero .btn-quiet{display:inline-flex;align-items:center;gap:25px;padding:11px 15px;border-radius:5px;font-size:11px;font-weight:600;transition:.2s}
-.hero .btn-primary{background:var(--lime);color:#14180b;border:1px solid var(--lime)}
-.hero .btn-primary:hover{background:#d8ff54;transform:translateY(-2px)}
+.hero .btn-primary{background:var(--lime);color:#08210a;border:1px solid var(--lime)}
+.hero .btn-primary:hover{background:#74ff79;transform:translateY(-2px)}
 .hero .btn-primary span{font-size:16px}
 .hero .btn-quiet{color:#b6bec8;border:1px solid var(--line)}
-.hero .btn-quiet:hover{border-color:#71834a;color:var(--lime)}
+.hero .btn-quiet:hover{border-color:#3d7a40;color:var(--lime)}
 .hero .hero-visual{height:390px;position:relative;display:grid;place-items:center}
 .hero .visual-glow{position:absolute;width:250px;height:250px;border-radius:50%;background:color-mix(in srgb,var(--lime) 8%,transparent);filter:blur(55px)}
 .hero .visual-grid{position:absolute;inset:5% 0;background-image:linear-gradient(#ffffff08 1px,transparent 1px),linear-gradient(90deg,#ffffff08 1px,transparent 1px);background-size:32px 32px;mask-image:radial-gradient(ellipse,black,transparent 72%)}
 .hero .orbit{position:absolute;border:1px solid color-mix(in srgb,var(--lime) 17%,transparent);border-radius:50%;transform:rotate(-24deg)}
 .hero .orbit-one{width:310px;height:175px}
 .hero .orbit-two{width:350px;height:220px;transform:rotate(53deg);border-color:#65a8ff27}
-.hero .hero-symbol{width:155px;height:155px;display:flex;align-items:center;justify-content:center;gap:8px;border:1px solid color-mix(in srgb,var(--lime) 31%,transparent);border-radius:34px;background:linear-gradient(145deg,#252c20,#14191a 70%);box-shadow:0 20px 80px #0009,0 0 55px color-mix(in srgb,var(--lime) 8%,transparent);transform:rotate(-8deg);z-index:1}
+.hero .hero-symbol{width:155px;height:155px;display:flex;align-items:center;justify-content:center;gap:8px;border:1px solid color-mix(in srgb,var(--lime) 31%,transparent);border-radius:34px;background:linear-gradient(145deg,#102a12,#14191a 70%);box-shadow:0 20px 80px #0009,0 0 55px color-mix(in srgb,var(--lime) 8%,transparent);transform:rotate(-8deg);z-index:1}
 .hero .symbol-core{font-size:65px;font-weight:800;letter-spacing:-.1em;color:#edf4df}
 .hero .symbol-core span{font-size:26px;color:var(--lime);vertical-align:top}
 .hero .symbol-bracket{font:42px var(--mono);color:var(--lime);opacity:.75}

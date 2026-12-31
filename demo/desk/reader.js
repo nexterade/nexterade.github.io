@@ -500,7 +500,7 @@ const Reader = (() => {
     foot.append(prev2, next2);
     out.append(body, foot);
     await chapter(d.page || 0);
-    if (my === token) bookSrc = {el: () => body, at: () => cur, count: spine.length, go: i => chapter(i, null, false)};
+    if (my === token) bookSrc = {el: () => body, at: () => cur, count: spine.length, title: i => sel.options[i].text, go: i => chapter(i, null, false)};
   }
 
   /* ---------------- lazy page list, shared by PDF and webtoon ---------------- */
@@ -642,13 +642,17 @@ const Reader = (() => {
   }
 
   /* ---------------- comics / webtoon (cbz, zip of pictures) ---------------- */
+  const SOURCE = /(\.(html?|css|m?js|jsx|tsx?|php|py|java|kt|go|rs|sh|c|h|cpp|vue|svelte)|(^|\/)package\.json)$/i;
   async function comic(zip, out, tools, d) {
     const names = [...zip.files.keys()]
       .filter(n => MIME[ext(n)] && !/(^|\/)(__MACOSX|\.)/.test(n))
       .sort((a, b) => a.localeCompare(b, undefined, {numeric: true, sensitivity: 'base'}));
-    if (!names.length) {
+    /* a source code zip is not a comic, even when most of it is pictures */
+    const files = [...zip.files.keys()].filter(n => !/(^|\/)(__MACOSX|\.)/.test(n));
+    const project = !/\.cbz$/i.test(d.name) && (files.some(n => SOURCE.test(n)) || names.length < files.length * 0.7);
+    if (!names.length || project) {
       const all_ = [...zip.files.values()];
-      out.appendChild(note('No pictures inside. This zip holds ' + all_.length + ' file(s):'));
+      out.appendChild(note((project && names.length ? 'This zip is a project, not a comic. Open it from Browse files to get the web preview. It holds ' : 'No pictures inside. This zip holds ') + all_.length + ' file(s):'));
       const ul = out.appendChild(el('ul'));
       all_.slice(0, 500).forEach(f => ul.appendChild(el('li', '', f.name + '  (' + kb(f.usize) + ')')));
       return;

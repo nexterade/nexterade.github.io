@@ -1,5 +1,16 @@
 # Changelog
 
+## [2.3.0] - 2026-12-31
+### Added
+- HIKARI ./GLOSSARY and ./GHOST products, and "How it works" on every card.
+
+### Changed
+- New PERNAH Syntax palette; dark stays the default. The accent resets once.
+- ./DESK 1.35.0 (including the embedded demo), /.CLASH 0.34.0, ./GIT 3.8.0 (formerly /.LAB).
+
+### Fixed
+- Section headings no longer collide with their labels while scrolling.
+
 ## [2.2.0] - 2026-12-29
 ### Added
 - Card carousel in Products: drag, scroll, arrow keys or buttons.

@@ -39,7 +39,7 @@
     });
     heads.forEach(h => {
       const d = h.parentElement.getBoundingClientRect().top - innerHeight / 2;
-      h.style.translate = off ? '' : `0 ${Math.max(-18, Math.min(18, d * .06)).toFixed(1)}px`;
+      h.style.translate = off ? '' : `0 ${Math.max(0, Math.min(18, -d * .06)).toFixed(1)}px`;
     });
   };
   const request = () => { if (!queued) { queued = true; requestAnimationFrame(frame); } };

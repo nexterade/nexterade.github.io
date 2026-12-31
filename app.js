@@ -68,7 +68,7 @@
   });
 
   // Accent, theme, volume
-  const COLORS = [['Lime', '#c5ee34'], ['Cyan', '#4fd8e8'], ['Sakura', '#ff8fc7'], ['Amber', '#ffc247'], ['Violet', '#b49bff']];
+  const COLORS = [['PERNAH Green', '#2bee34'], ['Cyan', '#4fd8e8'], ['Sakura', '#ff8fc7'], ['Amber', '#ffc247'], ['Violet', '#b49bff']];
   const custom = Object.assign(document.createElement('input'), { type: 'color', ariaLabel: 'Custom color' });
   const setAccent = c => {
     if (!/^#[0-9a-f]{6}$/i.test(c)) c = COLORS[0][1];
@@ -76,14 +76,14 @@
     const n = parseInt(c.slice(1), 16);
     root.style.setProperty('--on', ((n >> 16) * 299 + ((n >> 8) & 255) * 587 + (n & 255) * 114) / 1000 > 140 ? '#12160a' : '#fff');
     $$('#swatches button').forEach(b => b.setAttribute('aria-pressed', b.dataset.c === c));
-    store.set('hub-accent', c);
+    store.set('hub-accent-pernah', c);
   };
   COLORS.forEach(([name, c]) => {
     const b = Object.assign(document.createElement('button'), { type: 'button', ariaLabel: name, title: name });
     b.dataset.c = c; b.style.background = c; b.onclick = () => setAccent(c); $('#swatches').append(b);
   });
   custom.oninput = () => setAccent(custom.value); $('#swatches').append(custom);
-  setAccent(store.get('hub-accent') || COLORS[0][1]);
+  setAccent(store.get('hub-accent-pernah') || COLORS[0][1]);
 
   const light = matchMedia('(prefers-color-scheme: light)');
   let theme = store.get('hub-theme') || 'dark';
@@ -91,7 +91,7 @@
     theme = t; store.set('hub-theme', t);
     root.dataset.theme = t === 'auto' ? (light.matches ? 'light' : 'dark') : t;
     $$('#themeSeg button').forEach(b => b.setAttribute('aria-pressed', b.dataset.t === t));
-    $('meta[name=theme-color]').content = root.dataset.theme === 'light' ? '#f4f5f2' : '#0f1115';
+    $('meta[name=theme-color]').content = root.dataset.theme === 'light' ? '#f4f5ef' : '#141414';
   };
   $$('#themeSeg button').forEach(b => b.onclick = () => setTheme(b.dataset.t));
   light.addEventListener?.('change', () => setTheme(theme));
@@ -217,7 +217,7 @@
   function ask() { menu('ask', 'Risky action.'); }
   function cancel() { menu('git', 'Cancelled. Nothing changed.'); }
   function menu(name, msg) {
-    $('#labOut').textContent = `[] H I K A R I /.LAB\n──────────────────────\n${msg ? msg + '\n\n' : ''}${TITLE[name]}\n${MENUS[name].map(m => `  ${m[0]}) ${m[1]}`).join('\n')}\n❯ `;
+    $('#labOut').textContent = `[] H I K A R I  ./GIT\n──────────────────────\n${msg ? msg + '\n\n' : ''}${TITLE[name]}\n${MENUS[name].map(m => `  ${m[0]}) ${m[1]}`).join('\n')}\n❯ `;
     $('#labKeys').replaceChildren(...MENUS[name].map(([key, label, run]) => {
       const b = Object.assign(document.createElement('button'), { type: 'button', textContent: `${key} · ${label}` });
       b.onclick = () => { run(); $('#labKeys button')?.focus({ preventScroll: true }); }; return b;
@@ -228,7 +228,7 @@
   // Command palette
   const commands = [
     ...[['home', 'Overview'], ['products', 'Products'], ['demo', 'Live demo'], ['about', 'About'], ['contact', 'Contact']].map(([id, n]) => ['Open ' + n, () => go(id)]),
-    ['Demo ./DESK', () => demo('desk')], ['Demo /.CLASH', () => demo('clash')], ['Demo /.LAB', () => demo('lab')],
+    ['Demo ./DESK', () => demo('desk')], ['Demo /.CLASH', () => demo('clash')], ['Demo ./GIT', () => demo('lab')],
     ['Terminal', () => openTerm()],
     ['GitHub', () => window.open(links.github, '_blank', 'noopener')]
   ];

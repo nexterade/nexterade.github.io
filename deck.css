@@ -13,3 +13,4 @@
 .morph{display:inline-grid;white-space:nowrap}
 .morph b{grid-area:1/1;font-weight:inherit}
 .morph.busy{filter:url(#goo)}
+.deck-card:not([class*=" c"]){background:linear-gradient(160deg,#102a12,#141414 70%)}

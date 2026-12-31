@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#0f1115">
+<meta name="theme-color" content="#141414">
 <meta name="description" content="HIKARI ./HUB: tools by NEXTERADE that run on your own device. Try them live.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="HIKARI ./HUB — NEXTERADE">
-<meta property="og:description" content="HIKARI ./DESK, /.CLASH, dan /.LAB: tools that run on your own device.">
+<meta property="og:description" content="HIKARI ./DESK, ./GLOSSARY, /.CLASH, ./GIT and ./GHOST: tools that run on your own device.">
 <meta property="og:url" content="https://nexterade.github.io/">
 <meta property="og:image" content="https://nexterade.github.io/assets/desk.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -56,7 +56,7 @@
 <aside class="sidebar">
   <p class="label">WORKSPACE</p>
   <nav aria-label="Main"><a class="side-link" href="#home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/></svg><span>Overview</span></a><a class="side-link" href="#products"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v14H4zM4 10h16"/></svg><span>Products</span></a><a class="side-link" href="#demo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l11 7-11 7z"/></svg><span>Live demo</span></a><a class="side-link" href="#about"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-5 15-5 16 0"/></svg><span>About</span></a><a class="side-link" href="#contact"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v12H3zM3 7l9 7 9-7"/></svg><span>Contact</span></a></nav>
-  <div class="side-foot"><span>HIKARI ./HUB</span><span>v2.2.0</span></div>
+  <div class="side-foot"><span>HIKARI ./HUB</span><span>v2.3.0</span></div>
 </aside>
 
 <main id="main">
@@ -82,37 +82,58 @@
 <section class="section" id="products">
   <header class="head reveal"><p class="label">01 / PRODUCTS</p><h2>Things I've <em>built.</em></h2></header>
   <div class="grid"><article class="card featured reveal" id="p-desk">
-  <div class="card-top"><span>01 / FLAGSHIP</span><span class="ver"><i></i>v1.25.0</span></div>
-  <img class="shot" src="assets/desk.jpg" width="1200" height="600" alt="HIKARI ./DESK on desktop and phone" loading="lazy">
-  <div class="card-body"><h3>HIKARI ./DESK</h3><p>Open anything, view everything. Read, write and manage files on your own device. No account, no upload.</p><p class="tags">Python · JavaScript · Android / Windows / Linux / macOS</p><p class="gh" data-repo="hikari-desk"></p>
-  <div class="card-actions"><button class="btn solid sm" data-demo="desk">Live demo</button><a class="btn sm" href="https://github.com/nexterade/hikari-desk" target="_blank" rel="noreferrer">Repo ↗</a></div>
+  <div class="card-top"><span>01 / FLAGSHIP</span><span class="ver"><i></i>v1.35.0</span></div>
+  <img class="shot" src="assets/desk.jpg" width="1200" height="600" alt="HIKARI ./DESK preview" loading="lazy">
+  <div class="card-body"><h3>HIKARI ./DESK</h3><p>Open anything, view everything. Markdown, code, PDF, Office, EPUB, comics and more, with a book mode and in-file search. No account, no upload.</p><p class="tags">Python · JavaScript · Android / Windows / Linux / macOS</p><p class="gh" data-repo="hikari-desk"></p>
+  <div class="card-actions"><a class="btn solid sm" href="https://nexterade.github.io/hikari-desk/" target="_blank" rel="noreferrer">Live demo ↗</a><a class="btn sm" href="https://github.com/nexterade/hikari-desk" target="_blank" rel="noreferrer">Repo ↗</a></div>
+  <details><summary>How it works</summary><ol><li>A small Python server runs on your own device.</li><li>You use it from your browser, with no build step.</li><li>Your files stay with you.</li></ol></details>
   <details><summary>Install</summary><pre>git clone https://github.com/nexterade/hikari-desk
 cd hikari-desk
 python serve.py</pre><button class="btn sm copy">Copy</button></details></div>
-</article><article class="card reveal" id="p-clash">
-  <div class="card-top"><span>02 / NETWORKING</span><span class="ver"><i></i>v0.33.0</span></div>
-  <img class="shot" src="assets/clash.jpg" width="1200" height="600" alt="Banner HIKARI /.CLASH" loading="lazy">
-  <div class="card-body"><h3>HIKARI /.CLASH</h3><p>Offline CLI toolkit to convert and generate Mihomo configs: one template for Box for Root, Nikki and OpenClash.</p><p class="tags">Python · Mihomo · Termux</p><p class="gh" data-repo="hikari-clash"></p>
-  <div class="card-actions"><button class="btn solid sm" data-demo="clash">Live demo</button><a class="btn sm" href="https://github.com/nexterade/hikari-clash" target="_blank" rel="noreferrer">Repo ↗</a></div>
-  <details><summary>Install</summary><pre>git clone https://github.com/nexterade/hikari-clash</pre><button class="btn sm copy">Copy</button></details></div>
-</article><article class="card reveal" id="p-lab">
-  <div class="card-top"><span>03 / GIT TOOLS</span><span class="ver"><i></i>v2.2.2</span></div>
-  <pre class="shot term">[] H I K A R I /.LAB
-v2.2.2 · 光 · OFFLINE-FIRST
+</article><article class="card reveal" id="p-glossary">
+  <div class="card-top"><span>02 / LANGUAGE</span><span class="ver"><i></i>v0.2.0</span></div>
+  <pre class="shot term">▸_ HIKARI ./GLOSSARY
 ──────────────────────
-❯ Local Mode  ·  Git Mode
-❯ aksi berisiko? [y/N]</pre>
-  <div class="card-body"><h3>HIKARI /.LAB</h3><p>A safe, offline-first Git/GitHub console. Risky actions always default to N.</p><p class="tags">Python 3.10+ · stdlib · CLI</p><p class="gh" data-repo="hikari"></p>
+❯ Ask HIKARI
+❯ saved as draft
+❯ Push to GitHub</pre>
+  <div class="card-body"><h3>HIKARI ./GLOSSARY</h3><p>Ask what a word or sentence means, keep the answer, and publish it on GitHub Pages.</p><p class="tags">JavaScript · GitHub Pages · Gemini optional</p><p class="gh" data-repo="hikari-glossary"></p>
+  <div class="card-actions"><a class="btn solid sm" href="https://nexterade.github.io/hikari-glossary/" target="_blank" rel="noreferrer">Live demo ↗</a><a class="btn sm" href="https://github.com/nexterade/hikari-glossary" target="_blank" rel="noreferrer">Repo ↗</a></div>
+  <details><summary>How it works</summary><ol><li>Type a word or sentence and press Ask HIKARI.</li><li>The answer is saved as a draft.</li><li>Push to GitHub, or export a ZIP.</li></ol></details>
+  <details><summary>Install</summary><pre>git clone https://github.com/nexterade/hikari-glossary
+cd hikari-glossary</pre><button class="btn sm copy">Copy</button></details></div>
+</article><article class="card reveal" id="p-clash">
+  <div class="card-top"><span>03 / NETWORKING</span><span class="ver"><i></i>v0.34.0</span></div>
+  <img class="shot" src="assets/clash.jpg" width="1200" height="600" alt="HIKARI /.CLASH preview" loading="lazy">
+  <div class="card-body"><h3>HIKARI /.CLASH</h3><p>Offline CLI toolkit to convert and generate Mihomo configs for Box for Root, Nikki and OpenClash.</p><p class="tags">Python · Mihomo · Termux</p><p class="gh" data-repo="hikari-clash"></p>
+  <div class="card-actions"><button class="btn solid sm" data-demo="clash">Live demo</button><a class="btn sm" href="https://github.com/nexterade/hikari-clash" target="_blank" rel="noreferrer">Repo ↗</a></div>
+  <details><summary>How it works</summary><ol><li>Start from one neutral template.</li><li>Paste proxy links; platform-specific parts are injected.</li><li>The validator catches broken references before install.</li></ol></details>
+  <details><summary>Install</summary><pre>git clone https://github.com/nexterade/hikari-clash
+cd hikari-clash</pre><button class="btn sm copy">Copy</button></details></div>
+</article><article class="card reveal" id="p-lab">
+  <div class="card-top"><span>04 / GIT TOOLS</span><span class="ver"><i></i>v3.8.0</span></div>
+  <img class="shot" src="assets/git.svg" width="1200" height="600" alt="HIKARI ./GIT preview" loading="lazy">
+  <div class="card-body"><h3>HIKARI ./GIT</h3><p>A safety-first Git and GitHub console: one dashboard, 13 menus, and clear reports before and after changes. Formerly ./GIT.</p><p class="tags">Python 3.10+ · stdlib · Termux / Linux</p><p class="gh" data-repo="hikari"></p>
   <div class="card-actions"><button class="btn solid sm" data-demo="lab">Live demo</button><a class="btn sm" href="https://github.com/nexterade/hikari" target="_blank" rel="noreferrer">Repo ↗</a></div>
+  <details><summary>How it works</summary><ol><li>Scan the repository or a plain folder.</li><li>Review the push plan.</li><li>Confirm, then read the report.</li></ol></details>
   <details><summary>Install</summary><pre>git clone https://github.com/nexterade/hikari
 cd hikari
 pip install .
 hikari</pre><button class="btn sm copy">Copy</button></details></div>
+</article><article class="card reveal" id="p-ghost">
+  <div class="card-top"><span>05 / ARCHIVE</span><span class="ver"><i></i>v1.2.0</span></div>
+  <img class="shot" src="assets/ghost.jpg" width="1200" height="600" alt="HIKARI ./GHOST preview" loading="lazy">
+  <div class="card-body"><h3>HIKARI ./GHOST</h3><p>Read a large ChatGPT data export on your phone. No terminal, no server, no upload.</p><p class="tags">JavaScript · Browser · Android</p><p class="gh" data-repo="hikari-ghost"></p>
+  <div class="card-actions"><a class="btn solid sm" href="https://github.com/nexterade/hikari-ghost/releases" target="_blank" rel="noreferrer">Download ↗</a><a class="btn sm" href="https://github.com/nexterade/hikari-ghost" target="_blank" rel="noreferrer">Repo ↗</a></div>
+  <details><summary>How it works</summary><ol><li>Open ghost.html in your browser.</li><li>Pick the export zip.</li><li>Only the chat you open is drawn, then search it.</li></ol></details>
+  <details><summary>Install</summary><pre>Download ghost.html from Releases and open it.</pre><button class="btn sm copy">Copy</button></details></div>
 </article></div>
   <div class="deck reveal" tabindex="0" role="group" aria-roledescription="carousel" aria-label="Project cards">
 <a class="deck-card c0" href="#p-desk" draggable="false"><img src="assets/desk.jpg" alt="" loading="lazy" draggable="false"><span><strong>HIKARI ./DESK</strong>Files and editor</span></a>
 <a class="deck-card c1" href="#p-clash" draggable="false"><img src="assets/clash.jpg" alt="" loading="lazy" draggable="false"><span><strong>HIKARI /.CLASH</strong>Mihomo configs</span></a>
-<a class="deck-card c2" href="#p-lab" draggable="false"><b aria-hidden="true">▸_</b><span><strong>HIKARI /.LAB</strong>Git console</span></a>
+<a class="deck-card c2" href="#p-lab" draggable="false"><b aria-hidden="true">▸_</b><span><strong>HIKARI ./GIT</strong>Git console</span></a>
+<a class="deck-card" href="#p-glossary" draggable="false"><b aria-hidden="true">▸_</b><span><strong>HIKARI ./GLOSSARY</strong>Word meanings</span></a>
+<a class="deck-card" href="#p-ghost" draggable="false"><img src="assets/ghost.jpg" alt="" loading="lazy" draggable="false"><span><strong>HIKARI ./GHOST</strong>Chat export reader</span></a>
 <a class="deck-card c3" href="#home" draggable="false"><b aria-hidden="true">▸_</b><span><strong>HIKARI ./HUB</strong>This site</span></a>
 <a class="deck-card c4" href="https://github.com/nexterade/hikari-mihomo-dashboard" draggable="false" target="_blank" rel="noreferrer"><b aria-hidden="true">▸_</b><span><strong>Mihomo Dashboard</strong>Traffic stats</span></a>
   </div>
@@ -125,7 +146,7 @@ hikari</pre><button class="btn sm copy">Copy</button></details></div>
   <div class="tabs" role="tablist" aria-label="Product demo">
     <button role="tab" id="t-desk" aria-controls="d-desk" aria-selected="true">./DESK</button>
     <button role="tab" id="t-clash" aria-controls="d-clash" aria-selected="false">/.CLASH</button>
-    <button role="tab" id="t-lab" aria-controls="d-lab" aria-selected="false">/.LAB</button>
+    <button role="tab" id="t-lab" aria-controls="d-lab" aria-selected="false">./GIT</button>
   </div>
 
   <div class="panel" id="d-desk" role="tabpanel" aria-labelledby="t-desk">
